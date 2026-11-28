@@ -2311,6 +2311,14 @@
    "cond": "new",
    "size": 31.5,
    "seen": "2026-11-28"
+  },
+  "lenovo legion pro 34wd-10 34 inch wqhd oled monitor": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "Legion Pro 34WD-10",
+   "cond": "new",
+   "size": 34,
+   "seen": "2026-11-28"
   }
  },
  "posts": {
@@ -2351,5 +2359,5 @@
   }
  },
  "day": "2026-11-28",
- "calls": 90
+ "calls": 91
 }
