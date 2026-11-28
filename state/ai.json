@@ -2287,6 +2287,30 @@
    "cond": "new",
    "size": 27,
    "seen": "2026-11-28"
+  },
+  "benq mobiuz ex271qz 26.5 inch qhd 500hz oled gaming monitor with freesync premium pro": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "MOBIUZ EX271QZ",
+   "cond": "new",
+   "size": 26.5,
+   "seen": "2026-11-28"
+  },
+  "benq mobiuz ex271uz 26.5 inch 4k 240hz oled gaming monitor with 90w usb-c": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "MOBIUZ EX271UZ",
+   "cond": "new",
+   "size": 26.5,
+   "seen": "2026-11-28"
+  },
+  "benq mobiuz ex321uz 31.5 inch 4k 240hz oled gaming monitor with 90w usb-c": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "MOBIUZ EX321UZ",
+   "cond": "new",
+   "size": 31.5,
+   "seen": "2026-11-28"
   }
  },
  "posts": {
@@ -2327,5 +2351,5 @@
   }
  },
  "day": "2026-11-28",
- "calls": 86
+ "calls": 87
 }
