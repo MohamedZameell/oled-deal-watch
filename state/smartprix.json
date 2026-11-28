@@ -144,22 +144,22 @@
   "rows": []
  },
  "pd1d59vk1fv": {
-  "t": "2026-11-28T22:36:08.910Z",
-  "listPrice": 77999,
+  "t": "2026-11-28T23:51:03.390Z",
+  "listPrice": 78499,
   "name": "Samsung Odyssey OLED G9 LS49DG910SWXXL 49 inch Dual Quad HD Gaming Monitor",
   "url": "https://www.smartprix.com/monitors/samsung-odyssey-oled-g9-ls49dg910swxxl-49-ppd1d59vk1fv",
-  "drop": 0,
+  "drop": 1.6006459,
   "rows": [
    {
-    "store": "Amazon",
-    "price": 77999,
-    "stock": "OUT_OF_STOCK",
+    "store": "Flipkart",
+    "price": 78499,
+    "stock": "IN_STOCK",
     "cond": "new",
     "offers": []
    },
    {
-    "store": "Flipkart",
-    "price": 78499,
+    "store": "Amazon",
+    "price": 77999,
     "stock": "OUT_OF_STOCK",
     "cond": "new",
     "offers": []
