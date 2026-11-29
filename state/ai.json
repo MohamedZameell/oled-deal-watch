@@ -2335,6 +2335,14 @@
    "cond": "new",
    "size": 32,
    "seen": "2026-11-29"
+  },
+  "1.24 m (49) odyssey oled g9 2k dqhd gaming monitor with 240hz refresh rate ls49dg930sw [business]": {
+   "kind": "monitor",
+   "panel": "unknown",
+   "model": null,
+   "cond": "unknown",
+   "size": null,
+   "seen": "2026-11-29"
   }
  },
  "posts": {
@@ -2375,5 +2383,5 @@
   }
  },
  "day": "2026-11-29",
- "calls": 34
+ "calls": 35
 }
