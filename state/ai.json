@@ -750,7 +750,7 @@
    "model": "39GX900A",
    "cond": "new",
    "size": 39,
-   "seen": "2026-11-28"
+   "seen": "2026-11-29"
   },
   "benq mobiuz ex271uz (smartchoice) 27” 4k uhd 4th gen qd-oled 240hz gaming monitor| 0.03ms gtg|hdmi 2.0, dp 1.4|usb-c(90w)|99% dci-p3|amd freesync premium pro|kvm|height,swivel, tilt adjustable(white)": {
    "kind": "monitor",
@@ -1230,7 +1230,7 @@
    "model": null,
    "cond": "new",
    "size": 27,
-   "seen": "2026-11-28"
+   "seen": "2026-11-29"
   },
   "msi mag 321up qd-oled 31.5 inch 4k uhd gaming monitor - 3840x2160 quantum dot oled panel, 165hz,0.03ms,dci-p3, displayhdr true black 400 - dp 1.4a, hdmi 2.1(uhd 165hz), usb type-c [new · uniqueclick]": {
    "kind": "monitor",
@@ -1438,7 +1438,7 @@
    "model": null,
    "cond": "new",
    "size": 27,
-   "seen": "2026-11-28"
+   "seen": "2026-11-29"
   },
   "lg ultragear 27gx790a-b gaming monitor | 27 inch | 480 hz | 0.03 ms | 100% srgb rating": {
    "kind": "monitor",
@@ -2142,7 +2142,7 @@
    "model": "39GX900A-B",
    "cond": "new",
    "size": 39,
-   "seen": "2026-11-28"
+   "seen": "2026-11-29"
   },
   "alienware aw2725d 27\" (68.58 cm) qd-oled gaming monitor with 280hz refresh rate, 0.03ms response, nvidia g-sync compatible, hdcp supported, interstellar indigo design & adjustable stand [new · tech junction]": {
    "kind": "monitor",
@@ -2359,5 +2359,5 @@
   }
  },
  "day": "2026-11-29",
- "calls": 6
+ "calls": 7
 }
