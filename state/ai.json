@@ -1342,7 +1342,7 @@
    "model": "LS49DG930SW",
    "cond": "new",
    "size": 49,
-   "seen": "2026-11-28"
+   "seen": "2026-11-29"
   },
   "1.24 m (49) odyssey oled g9 2k dqhd gaming monitor with 240hz refresh rate ls49dg930sw [corporate/student/business]": {
    "kind": "monitor",
@@ -1350,7 +1350,7 @@
    "model": "LS49DG930SW",
    "cond": "new",
    "size": 49,
-   "seen": "2026-11-28"
+   "seen": "2026-11-29"
   },
   "alienware aw3926qw 39\" 5k oled curved gaming monitor, 165hz refresh rate, 0.03ms response time, hdr, nvidia g-sync + amd freesync premium pro + vesa, amd freesync premium pro, hdmi 2.1, usb-c": {
    "kind": "monitor",
@@ -2359,5 +2359,5 @@
   }
  },
  "day": "2026-11-29",
- "calls": 22
+ "calls": 23
 }
