@@ -1662,7 +1662,7 @@
    "model": "LS32HG800SW",
    "cond": "new",
    "size": 32,
-   "seen": "2026-11-29"
+   "seen": "2026-11-30"
   },
   "68.5 cm (27) odyssey oled g6 g61sh qhd 240hz gaming monitor ls27hg612sw [student]": {
    "kind": "monitor",
@@ -2415,5 +2415,5 @@
   }
  },
  "day": "2026-11-30",
- "calls": 30
+ "calls": 31
 }
