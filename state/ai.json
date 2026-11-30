@@ -2375,6 +2375,14 @@
    "cond": "new",
    "size": 32,
    "seen": "2026-11-30"
+  },
+  "alienware 27 aw2725df, qhd (2560 x 1440), qd-oled, 360hz gaming monitor": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "AW2725DF",
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-11-30"
   }
  },
  "posts": {
@@ -2415,5 +2423,5 @@
   }
  },
  "day": "2026-11-30",
- "calls": 52
+ "calls": 53
 }
