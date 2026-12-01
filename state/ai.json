@@ -982,7 +982,7 @@
    "model": "MOBIUZ EX271UZ",
    "cond": "new",
    "size": 27,
-   "seen": "2026-11-24"
+   "seen": "2026-12-01"
   },
   "asus xg32ucwmg (oled 4k) 31.5 inch 480hz rog strix monitor": {
    "kind": "monitor",
@@ -2399,6 +2399,14 @@
    "cond": "new",
    "size": 49,
    "seen": "2026-12-01"
+  },
+  "asus pg27aqwp-w (oled) 26.5 inch 540hz rog swift monitor": {
+   "kind": "monitor",
+   "panel": "unknown",
+   "model": "PG27AQWP-W",
+   "cond": "new",
+   "size": 26.5,
+   "seen": "2026-12-01"
   }
  },
  "posts": {
@@ -2439,5 +2447,5 @@
   }
  },
  "day": "2026-12-01",
- "calls": 28
+ "calls": 30
 }
