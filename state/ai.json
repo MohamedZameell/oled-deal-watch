@@ -1710,7 +1710,7 @@
    "model": "LS32HG800SW",
    "cond": "new",
    "size": 32,
-   "seen": "2026-11-26"
+   "seen": "2026-12-01"
   },
   "68.5 cm (27) odyssey oled g6 g61sh qhd 240hz gaming monitor ls27hg612sw [corporate/business]": {
    "kind": "monitor",
@@ -2447,5 +2447,5 @@
   }
  },
  "day": "2026-12-01",
- "calls": 40
+ "calls": 41
 }
