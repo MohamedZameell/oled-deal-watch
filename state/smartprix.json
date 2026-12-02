@@ -630,22 +630,22 @@
   "rows": []
  },
  "pd1vkoty4nf": {
-  "t": "2026-12-02T11:51:04.992Z",
-  "listPrice": 117999,
+  "t": "2026-12-02T14:21:09.822Z",
+  "listPrice": 121099,
   "name": "LG 39GS95QE 39 inch Ultra HD 4K Gaming Monitor",
   "url": "https://www.smartprix.com/monitors/lg-39gs95qe-39-inch-ultra-hd-4k-gaming-monitor-ppd1vkoty4nf",
-  "drop": -5.572549,
+  "drop": 0,
   "rows": [
    {
-    "store": "Flipkart",
-    "price": 121099,
-    "stock": "IN_STOCK",
+    "store": "Amazon",
+    "price": 117999,
+    "stock": "OUT_OF_STOCK",
     "cond": "new",
     "offers": []
    },
    {
-    "store": "Amazon",
-    "price": 117999,
+    "store": "Flipkart",
+    "price": 121099,
     "stock": "OUT_OF_STOCK",
     "cond": "new",
     "offers": []
