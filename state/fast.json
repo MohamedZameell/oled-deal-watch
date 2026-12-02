@@ -80,8 +80,8 @@
   "t": "2026-12-01T08:40:42.583Z"
  },
  "bhid|2~MONGZ75ZEVHFCPPH": {
-  "price": 101299,
-  "t": "2026-11-24T15:15:40.047Z"
+  "price": 91900,
+  "t": "2026-12-02T13:50:49.195Z"
  },
  "bhid|2~MONHNMGF8JX2S2HZ": {
   "price": 44210,
@@ -147,7 +147,16 @@
   "price": 91998,
   "t": "2026-11-11T22:30:37.059Z"
  },
- "log": [],
+ "log": [
+  {
+   "title": "Samsung Odyssey G9 86.36 cm (34 inch) Curved UWQHD OLED Panel with HDR10+, Gaming, Speaker, IoT Hub, Voice Assistants, Height Adjustable Stand, Neo Quantum Processor, OLED Safeguard, Smart Gaming Monitor (LS34BG850SWXXL)",
+   "price": 91900,
+   "why": "dropped from ₹1,01,299 (usual ~₹1,01,299) (BuyHatke price, stock not confirmed: check before buying)",
+   "where": "Flipkart",
+   "url": "https://www.flipkart.com/samsung-odyssey-g9-86-36-cm-34-inch-curved-uwqhd-oled-panel-hdr10-gaming-speaker-iot-hub-voice-assistants-height-adjustable-stand-neo-quantum-processor-safeguard-smart-gaming-monitor-ls34bg850swxxl/p/itmf481c09b6ef26",
+   "t": "2026-12-02T13:50:49.195Z"
+  }
+ ],
  "AW2726DM|amazon": {
   "price": 33728,
   "t": "2026-11-02T20:05:19.692Z"
@@ -375,8 +384,8 @@
   "was": 50294
  },
  "bhid|2~MONHR3GZYEZ7X5B9": {
-  "price": 125000,
-  "t": "2026-12-02T13:45:47.121Z"
+  "price": 106990,
+  "t": "2026-12-02T13:50:49.195Z"
  },
  "bhid|63~B0D6GFLPFL": {
   "price": 153399,
@@ -514,5 +523,9 @@
  "lst|az~B0FF9G83LK": {
   "price": 111178,
   "t": "2026-12-02T07:35:36.823Z"
+ },
+ "34G85SB|flipkart": {
+  "price": 91900,
+  "t": "2026-12-02T13:50:49.195Z"
  }
 }
