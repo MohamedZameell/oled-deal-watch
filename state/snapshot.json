@@ -1,5 +1,5 @@
 {
- "t": "2026-12-02T06:28:05.513Z",
+ "t": "2026-12-02T06:45:04.244Z",
  "items": [
   {
    "key": "49G93SD",
@@ -22,6 +22,16 @@
    "url": "https://www.amazon.in/dp/B0GYG3VLMR"
   },
   {
+   "key": "AW2725D",
+   "generic": false,
+   "source": "Amazon.in",
+   "retailer": "amazon",
+   "price": 57499,
+   "risky": false,
+   "title": "Alienware AW2725D 27\" (68.58 cm) QD-OLED Gaming Monitor with 280Hz Refresh Rate, 0.03ms Response, NVIDIA G-SYNC Compatible, HDCP Supported, Interstellar Indigo Design & Adjustable Stand",
+   "url": "https://www.amazon.in/dp/B0FHB4KWBF"
+  },
+  {
    "key": "AI 68CEGACBIN",
    "generic": false,
    "source": "Amazon.in",
@@ -32,24 +42,14 @@
    "url": "https://www.amazon.in/dp/B0HFN6Y3RH"
   },
   {
-   "key": "39GX900A",
+   "key": "27GX790A",
    "generic": false,
-   "source": "Amazon.in",
+   "source": "Amazon (direct)",
    "retailer": "amazon",
-   "price": 99500,
+   "price": 79900,
    "risky": false,
-   "title": "LG 39GX900A Smartchoice 99cm (39 Inch) Ultragear OLED (3440x1440) Curved Gaming Monitor, 240Hz, 0.03ms(GtG), NVIDIA G-Sync, AMD FreeSync Premium Pro, HDMI X 2, DP, USB-C, Tilt/Height/Swivel Adjustable",
-   "url": "https://www.amazon.in/dp/B0GMQCNYZ1"
-  },
-  {
-   "key": "EX271UZ",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 91998,
-   "risky": false,
-   "title": "BenQ MOBIUZ EX271UZ (Smartchoice) 27” 4K UHD 4th Gen QD-OLED 240Hz Gaming Monitor| 0.03ms GtG|HDMI 2.0, DP 1.4|USB-C(90W)|99% DCI-P3|AMD FreeSync Premium Pro|KVM|Height,Swivel, Tilt Adjustable(White)",
-   "url": "https://www.amazon.in/dp/B0G1BRCP3V"
+   "title": "LG 27GX790A-B 27-inch Ultragear OLED Gaming Monitor QHD 1440p 480Hz",
+   "url": "https://www.amazon.in/dp/B0DYVNZR13"
   },
   {
    "key": "27G80SH",
@@ -62,26 +62,6 @@
    "url": "https://www.amazon.in/dp/B0H41XJ8JF"
   },
   {
-   "key": "27GS95QE",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 79999,
-   "risky": false,
-   "title": "LG 27 inch Ultragear OLED QHD Gaming Monitor(2560 x 1440) 240Hz, 0.03ms, G-Sync Compatible, AMD FreeSync™, 1.5M:1 Contrast Ratio, HDR True Black 400, virtually Borderless,Height, Pivot,Tilt,27GS95QE",
-   "url": "https://www.amazon.in/dp/B0D7HHPW2W"
-  },
-  {
-   "key": "AW2725D",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 57499,
-   "risky": false,
-   "title": "Alienware AW2725D 27\" (68.58 cm) QD-OLED Gaming Monitor with 280Hz Refresh Rate, 0.03ms Response, NVIDIA G-SYNC Compatible, HDCP Supported, Interstellar Indigo Design & Adjustable Stand",
-   "url": "https://www.amazon.in/dp/B0FHB4KWBF"
-  },
-  {
    "key": "XG27ACDMS",
    "generic": false,
    "source": "Amazon.in",
@@ -90,26 +70,6 @@
    "risky": false,
    "title": "ASUS ROG Strix OLED XG27ACDMS Gaming Monitor ― 27-inch (26.5-inch viewable) 1440p QD-OLED Panel, 280 Hz, 0.03 ms, Custom heatsink, Neo Proximity Sensor, OLED Care Pro, G-SYNC® Compatible, 99% DCI-P3",
    "url": "https://www.amazon.in/dp/B0FQV3222X"
-  },
-  {
-   "key": "PG27AQDM",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 81849,
-   "risky": false,
-   "title": "ASUS ROG Swift 27”1440P OLED DSC Gaming Monitor (PG27AQDM) - QHD (2560x1440), 240Hz, 0.03ms, G-SYNC Compatible, Anti-Glare Micro-Texture Coating, 99% DCI-P3, True 10-bit, DisplayPort,Black",
-   "url": "https://www.amazon.in/dp/B0C32SVFDQ"
-  },
-  {
-   "key": "27GX790A",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 79900,
-   "risky": false,
-   "title": "LG 27GX790A-B 27-inch Ultragear OLED Gaming Monitor QHD 1440p 480Hz",
-   "url": "https://www.amazon.in/dp/B0DYVNZR13"
   },
   {
    "key": "32G80SH",
@@ -142,6 +102,16 @@
    "url": "https://www.amazon.in/dp/B0DKNZSP3Q"
   },
   {
+   "key": "CO49DQ",
+   "generic": false,
+   "source": "Amazon.in",
+   "retailer": "amazon",
+   "price": 95029,
+   "risky": false,
+   "title": "GIGABYTE AORUS CO49DQ 49\" OLED (Curve), 5120 x 1440 (DQHD), 144Hz, 0.03 ms (GTG), FreeSync Premium Pro, 1000 nits (Typ, HDR APL 3%), HDR True Black 400",
+   "url": "https://www.amazon.in/dp/B0D7HPVQYW"
+  },
+  {
    "key": "AW3225QF",
    "generic": false,
    "source": "Amazon.in",
@@ -150,16 +120,6 @@
    "risky": false,
    "title": "Alienware-AW3225QF 80.01cm (32\") 4K QD-OLED Gaming Monitor, Screen Coating: Anti-Reflection, Color Support: 1.07 Billion, Response Time: 0.03ms(typical), Ports: 1x DP1.4, 2x HDMI 2.1, 5x USB 3.2 Gen 1",
    "url": "https://www.amazon.in/dp/B0CVQGSRZ9"
-  },
-  {
-   "key": "AI MOBIUZEX271QZ",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 85998,
-   "risky": false,
-   "title": "BenQ MOBIUZ EX271QZ 27”(Smartchoice) 2K QHD 3rd Gen QD-OLED 500Hz Gaming Monitor| 0.03ms GtG|HDMI 2.1, DP 1.4|USB-C|99% DCI-P3|AMD FreeSync Premium Pro|Height,Swivel, Tilt Adjustable(White)",
-   "url": "https://www.amazon.in/dp/B0GXVHF621"
   },
   {
    "key": "AW2725D",
@@ -340,146 +300,6 @@
    "risky": false,
    "title": "LG Ultragear 27GX790A-B Gaming Monitor | 27 Inch | 480 HZ | 0.03 MS | 100% SRGB Rating",
    "url": "https://elitehubs.com/products/lg-ultragear-27gx790a-b-27-inch-qhd-480hz-oled-panel-100-srgb-0-03ms-nvidia-gsync-gaming-monitor"
-  },
-  {
-   "key": "AI S3225QC",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 75790,
-   "risky": false,
-   "title": "Dell S3225QC 32 inch 120Hz 4K QD-OLED Monitor HDR Dolby Vision",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/dell-s3225qc-32-inch-120hz-4k-qd-oled-monitor-hdr-dolby-vision/"
-  },
-  {
-   "key": "AI MOBIUZEX271QZ",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 95480,
-   "risky": false,
-   "title": "BenQ MOBIUZ EX271QZ 27 2K QHD 3rd Gen QD-OLED 500Hz Gaming Monitor",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/benq-mobiuz-ex271qz-27-2k-qhd-3rd-gen-qd-oled-500hz-gaming-monitor/"
-  },
-  {
-   "key": "XG27ACDMS",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 61335,
-   "risky": false,
-   "title": "Asus XG27ACDMS (OLED) 26.5 Inch 280Hz ROG Strix Monitor",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/asus-xg27acdms-oled-26-5-inch-280hz-rog-strix-monitor/"
-  },
-  {
-   "key": "PG27AQWP",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 147560,
-   "risky": false,
-   "title": "ASUS ROG Swift OLED PG27AQWP-G Edition 20 27 Inch QHD 540Hz Gaming Monitor",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/asus-rog-swift-oled-pg27aqwp-g-edition-20-27-inch-qhd-540hz-gaming-monitor/"
-  },
-  {
-   "key": "XG32UCWG",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 110980,
-   "risky": false,
-   "title": "Asus ROG Strix OLED XG32UCWG gaming monitor ―32-inch",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/asus-xg32ucwg-oled-4k-31-5-inch-330hz-rog-strix-monitor/"
-  },
-  {
-   "key": "XG27AQDMES",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 53199,
-   "risky": false,
-   "title": "ASUS ROG Strix OLED 27 inch XG27AQDMES QHD 240Hz Gaming Monitor",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/asus-rog-strix-oled-27-inch-xg27aqdmes-qhd-240hz-gaming-monitor/"
-  },
-  {
-   "key": "39GS95QE",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 123760,
-   "risky": false,
-   "title": "LG 39GS95QE 39 inch Ultragear OLED Curved Gaming Monitor Black",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/lg-39gs95qe-39-inch-ultragear-oled-curved-gaming-monitor-black/"
-  },
-  {
-   "key": "AI PA32UCDM",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 200279,
-   "risky": false,
-   "title": "Asus PA32UCDM (OLED) 32 Inch 240Hz Pro Art Monitor",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/asus-pa32ucdm-oled-32-inch-240hz-pro-art-monitor/"
-  },
-  {
-   "key": "49G93SD",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 91000,
-   "risky": false,
-   "title": "Samsung Odyssey OLED G9 2K DQHD 49 Inch 240Hz 5120 x 1440 Resolution Panel Gaming Monitors LS49DG930SWXXL",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/samsung-49-inch-240hz-5120-x-1440-resolution-0-03ms-response-time-oled-panel-gaming-monitors-ls49dg930swxxl/"
-  },
-  {
-   "key": "49G91SD",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 79560,
-   "risky": false,
-   "title": "Samsung Odyssey OLED G9 49 Inch 144Hz 5120 x 1440 Resolution 0.03ms Response Time OLED Panel Gaming Monitors LS49DG910SWXXL",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/samsung-49-inch-144hz-5120-x-1440-resolution-0-03ms-response-time-oled-panel-gaming-monitors-ls49dg910swxxl/"
-  },
-  {
-   "key": "27GX790A",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 86996,
-   "risky": false,
-   "title": "LG UltraGear 27GX790A-B 27 inch 480Hz OLED QHD 1440P Gaming Monitor",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/lg-ultragear-27gx790a-b-27-inch-480hz-oled-qhd-1440p-gaming-monitor/"
-  },
-  {
-   "key": "FO27Q2",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 62693,
-   "risky": false,
-   "title": "Gigabyte AORUS FO27Q2 27 inch Inch OLED 1440p 240 Hz Gaming Monitor Black",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-aorus-fo27q2-27-inch-inch-oled-1440p-240-hz-gaming-monitor-black/"
-  },
-  {
-   "key": "CO49DQ",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 89374,
-   "risky": false,
-   "title": "Gigabyte Aorus CO49DQ 49 Inch QD OLED 144Hz DQHD Ultrawide Curved Gaming Monitor",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-aorus-co49dq-49-inch-qd-oled-144hz-dqhd-ultrawide-curved-gaming-monitor-2/"
-  },
-  {
-   "key": "32G80SH",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 90520,
-   "risky": false,
-   "title": "Samsung Odyssey OLED G8 LS32HG800SWXXL 32-inch 4K UHD QD-OLED Gaming Monitor LS32HG800SWXXL",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/samsung-odyssey-g8-32-inch-oled-4k-gaming-monitor-ls32hg800swxxl/"
   },
   {
    "key": "MAG341CQP",
@@ -782,6 +602,16 @@
    "url": "https://www.tpstech.in/products/gigabyte-aorus-fo27q3-27-360hz-1440p-hdr-oled-gaming-monitor"
   },
   {
+   "key": "AW2726DM",
+   "generic": false,
+   "source": "MD Computers",
+   "retailer": "mdcomputers",
+   "price": 39300,
+   "risky": false,
+   "title": "Dell Alienware AW2726DM 27 Inch 2K Gaming Monitor",
+   "url": "https://mdcomputers.in/product/dell-alienware-27-inch-gaming-monitor-aw2726dm"
+  },
+  {
    "key": "27G50SF",
    "generic": false,
    "source": "MD Computers",
@@ -802,14 +632,24 @@
    "url": "https://mdcomputers.in/product/lenovo-legion-27-inch-gaming-monitor-67e1gac1in"
   },
   {
-   "key": "32G80SH",
+   "key": "AG276QZD2",
    "generic": false,
    "source": "MD Computers",
    "retailer": "mdcomputers",
-   "price": 92100,
+   "price": 45800,
    "risky": false,
-   "title": "Samsung Odyssey OLED G8 G80SH Silver 32 Inch 4K Gaming Monitor",
-   "url": "https://mdcomputers.in/product/samsung-odyssey-g8-g80sh-32-inch-gaming-monitor-ls32hg800swxxl"
+   "title": "AOC Agon Pro AG276QZD2 27 Inch Gaming Monitor",
+   "url": "https://mdcomputers.in/product/aoc-agon-pro-27-inch-gaming-monitor-ag276qzd2"
+  },
+  {
+   "key": "32G73SH",
+   "generic": false,
+   "source": "MD Computers",
+   "retailer": "mdcomputers",
+   "price": 74600,
+   "risky": false,
+   "title": "Samsung Odyssey G7 G73SH LS32HG730SWXXL 32 Inch UHD 4K Gaming Monitor",
+   "url": "https://mdcomputers.in/product/samsung-odyssey-g7-g73sh-32-inch-gaming-monitor-ls32hg730swxxl"
   },
   {
    "key": "AW3225QF",
@@ -820,6 +660,16 @@
    "risky": false,
    "title": "Dell Alienware AW3225QF 32 Inch Curved 4K QD-OLED Gaming Monitor",
    "url": "https://mdcomputers.in/product/dell-alienware-32-inch-curved-gaming-monitor-aw3225qf"
+  },
+  {
+   "key": "32G80SH",
+   "generic": false,
+   "source": "MD Computers",
+   "retailer": "mdcomputers",
+   "price": 92100,
+   "risky": false,
+   "title": "Samsung Odyssey OLED G8 G80SH Silver 32 Inch 4K Gaming Monitor",
+   "url": "https://mdcomputers.in/product/samsung-odyssey-g8-g80sh-32-inch-gaming-monitor-ls32hg800swxxl"
   },
   {
    "key": "MAG341CQP",
@@ -842,16 +692,6 @@
    "url": "https://mdcomputers.in/product/msi-34-inch-gaming-monitor-mpg-341cqpx-qd-oled"
   },
   {
-   "key": "49G93SD",
-   "generic": false,
-   "source": "MD Computers",
-   "retailer": "mdcomputers",
-   "price": 92500,
-   "risky": false,
-   "title": "Samsung Odyssey OLED G9 2K DQHD LS49DG930SWXXL 49 Inch Curved Gaming Monitor",
-   "url": "https://mdcomputers.in/product/samsung-odyssey-g9-49-inch-curved-gaming-monitor-ls49dg930swxxl"
-  },
-  {
    "key": "39GX900A",
    "generic": false,
    "source": "MD Computers",
@@ -862,34 +702,14 @@
    "url": "https://mdcomputers.in/product/lg-ultragear-39-inch-curved-gaming-monitor-39gx900a-b"
   },
   {
-   "key": "AW2726DM",
+   "key": "49G93SD",
    "generic": false,
    "source": "MD Computers",
    "retailer": "mdcomputers",
-   "price": 39300,
+   "price": 92500,
    "risky": false,
-   "title": "Dell Alienware AW2726DM 27 Inch 2K Gaming Monitor",
-   "url": "https://mdcomputers.in/product/dell-alienware-27-inch-gaming-monitor-aw2726dm"
-  },
-  {
-   "key": "AG276QZD2",
-   "generic": false,
-   "source": "MD Computers",
-   "retailer": "mdcomputers",
-   "price": 45800,
-   "risky": false,
-   "title": "AOC Agon Pro AG276QZD2 27 Inch Gaming Monitor",
-   "url": "https://mdcomputers.in/product/aoc-agon-pro-27-inch-gaming-monitor-ag276qzd2"
-  },
-  {
-   "key": "32G73SH",
-   "generic": false,
-   "source": "MD Computers",
-   "retailer": "mdcomputers",
-   "price": 74600,
-   "risky": false,
-   "title": "Samsung Odyssey G7 G73SH LS32HG730SWXXL 32 Inch UHD 4K Gaming Monitor",
-   "url": "https://mdcomputers.in/product/samsung-odyssey-g7-g73sh-32-inch-gaming-monitor-ls32hg730swxxl"
+   "title": "Samsung Odyssey OLED G9 2K DQHD LS49DG930SWXXL 49 Inch Curved Gaming Monitor",
+   "url": "https://mdcomputers.in/product/samsung-odyssey-g9-49-inch-curved-gaming-monitor-ls49dg930swxxl"
   },
   {
    "key": "27G80SH",
@@ -996,7 +816,7 @@
    "generic": false,
    "source": "BuyHatke · Flipkart",
    "retailer": "flipkart",
-   "price": 76999,
+   "price": 78499,
    "risky": false,
    "title": "Samsung Odyssey OLED G9 124.3 cm (49 inch) Curved DQHD OLED Panel Gaming Monitor (LS49DG910SWXXL)",
    "url": "https://www.flipkart.com/samsung-odyssey-oled-g9-124-3-cm-49-inch-curved-dqhd-panel-gaming-monitor-ls49dg910swxxl/p/itme0c676f11bb98"
@@ -1192,16 +1012,6 @@
    "url": "https://www.flipkart.com/samsung-odyssey-g9-124-46-cm-49-inch-curved-dqhd-led-backlit-oled-panel-hdr10-quantum-dot-1800r-curvature-amd-free-sync-compatible-height-adjustable-stand-gaming-monitor-ls49dg930swxxl/p/itm8c0efde93177a"
   },
   {
-   "key": "CO49DQ",
-   "generic": false,
-   "source": "Amazon (direct)",
-   "retailer": "amazon",
-   "price": 95029,
-   "risky": false,
-   "title": "GIGABYTE AORUS CO49DQ 49\" OLED (Curve), 5120 x 1440 (DQHD), 144Hz, 0.03 ms (GTG), FreeSync Premium Pro, 1000 nits (Typ, HDR APL 3%), HDR True Black 400",
-   "url": "https://www.amazon.in/dp/B0D7HPVQYW"
-  },
-  {
    "key": "XG27AQDMG",
    "generic": false,
    "source": "Amazon (direct)",
@@ -1222,6 +1032,16 @@
    "url": "https://www.amazon.in/dp/B0G12R9WG3"
   },
   {
+   "key": "39GX900A",
+   "generic": false,
+   "source": "Amazon (direct)",
+   "retailer": "amazon",
+   "price": 99500,
+   "risky": false,
+   "title": "LG 39GX900A Smartchoice 99cm (39 Inch) Ultragear OLED (3440x1440) Curved Gaming Monitor, 240Hz, 0.03ms(GtG), NVIDIA G-Sync, AMD FreeSync Premium Pro, HDMI X 2, DP, USB-C, Tilt/Height/Swivel Adjustable",
+   "url": "https://www.amazon.in/dp/B0GMQCNYZ1"
+  },
+  {
    "key": "MAG321UPX",
    "generic": false,
    "source": "Amazon (direct)",
@@ -1230,6 +1050,26 @@
    "risky": false,
    "title": "MSI MAG 321UPX QD-OLED 31.5 Inch 4K UHD Flat Gaming Monitor - 3840 x 2160 Quantum Dot OLED Panel, 240Hz / 0.03ms, 99% DCI-P3, DisplayHDR True Black 400, KVM - DP 1.4a, HDMI 2.1, USB Type-C",
    "url": "https://www.amazon.in/dp/B0BSLKDLMV"
+  },
+  {
+   "key": "27GS95QE",
+   "generic": false,
+   "source": "Amazon (direct)",
+   "retailer": "amazon",
+   "price": 79999,
+   "risky": false,
+   "title": "LG 27 inch Ultragear OLED QHD Gaming Monitor(2560 x 1440) 240Hz, 0.03ms, G-Sync Compatible, AMD FreeSync™, 1.5M:1 Contrast Ratio, HDR True Black 400, virtually Borderless,Height, Pivot,Tilt,27GS95QE",
+   "url": "https://www.amazon.in/dp/B0D7HHPW2W"
+  },
+  {
+   "key": "AI MOBIUZEX271QZ",
+   "generic": false,
+   "source": "Amazon (direct)",
+   "retailer": "amazon",
+   "price": 85998,
+   "risky": false,
+   "title": "BenQ MOBIUZ EX271QZ 27”(Smartchoice) 2K QHD 3rd Gen QD-OLED 500Hz Gaming Monitor| 0.03ms GtG|HDMI 2.1, DP 1.4|USB-C|99% DCI-P3|AMD FreeSync Premium Pro|Height,Swivel, Tilt Adjustable(White)",
+   "url": "https://www.amazon.in/dp/B0GXVHF621"
   },
   {
    "key": "32GS95UV",
@@ -1242,14 +1082,14 @@
    "url": "https://www.amazon.in/dp/B0FCYHQLNQ"
   },
   {
-   "key": "AW2725DF",
+   "key": "EX271UZ",
    "generic": false,
    "source": "Amazon (direct)",
    "retailer": "amazon",
-   "price": 95990,
+   "price": 91998,
    "risky": false,
-   "title": "Alienware 27 AW2725DF, QHD (2560 x 1440), QD-OLED, 360Hz Gaming Monitor [sold by ShopForBest]",
-   "url": "https://www.amazon.in/dp/B0CZSGWLD5"
+   "title": "BenQ MOBIUZ EX271UZ (Smartchoice) 27” 4K UHD 4th Gen QD-OLED 240Hz Gaming Monitor| 0.03ms GtG|HDMI 2.0, DP 1.4|USB-C(90W)|99% DCI-P3|AMD FreeSync Premium Pro|KVM|Height,Swivel, Tilt Adjustable(White)",
+   "url": "https://www.amazon.in/dp/B0G1BRCP3V"
   },
   {
    "key": "AI 32\"OLED4KODYSSEYG7",
@@ -1262,6 +1102,16 @@
    "url": "https://www.amazon.in/dp/B0H1CTHJDW"
   },
   {
+   "key": "AW2725DF",
+   "generic": false,
+   "source": "Amazon (direct)",
+   "retailer": "amazon",
+   "price": 95990,
+   "risky": false,
+   "title": "Alienware 27 AW2725DF, QHD (2560 x 1440), QD-OLED, 360Hz Gaming Monitor [sold by ShopForBest]",
+   "url": "https://www.amazon.in/dp/B0CZSGWLD5"
+  },
+  {
    "key": "27G61SH",
    "generic": false,
    "source": "Smartprix · Amazon",
@@ -1270,6 +1120,16 @@
    "risky": false,
    "title": "Samsung Odyssey G6 G61SH 27 inch QD-OLED Gaming Monitor (LS27HG612SWXXL)",
    "url": "https://www.smartprix.com/monitors/samsung-odyssey-g6-g61sh-27-inch-qd-oled-ppd1m7m989hl"
+  },
+  {
+   "key": "PG27AQDM",
+   "generic": false,
+   "source": "Smartprix · Amazon",
+   "retailer": "amazon",
+   "price": 81849,
+   "risky": false,
+   "title": "Asus ROG Swift PG27AQDM 27 inch Quad HD Gaming Monitor",
+   "url": "https://www.smartprix.com/monitors/asus-rog-swift-pg27aqdm-27-inch-quad-hd-gaming-ppd1btl9e4wn"
   },
   {
    "key": "49G93SC",
