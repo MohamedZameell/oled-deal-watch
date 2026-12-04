@@ -194,8 +194,8 @@
   "t": "2026-11-06T02:15:24.615Z"
  },
  "bhid|2~MONHG4U2SRECGQ2M": {
-  "price": 85500,
-  "t": "2026-11-06T01:20:26.013Z"
+  "price": 85523,
+  "t": "2026-12-04T21:40:28.557Z"
  },
  "bhid|63~B0BSLKDLMV": {
   "price": 114044,
@@ -527,8 +527,9 @@
   "t": "2026-11-30T15:25:30.514Z"
  },
  "lst|flipkart.com/tonzo-218-44-cm-86-inch-4k-ultra-hd-oled-panel-monitor-interactive-flat-camera-8-128-gb-android-14-display/p/itme5fb372997068|flipkart": {
-  "price": 123064,
-  "t": "2026-12-01T08:55:46.854Z"
+  "price": 123108,
+  "t": "2026-12-04T21:40:28.557Z",
+  "was": 123064
  },
  "lst|az~B0FF9G83LK": {
   "price": 111178,
