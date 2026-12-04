@@ -2382,7 +2382,7 @@
    "model": "AW2725DF",
    "cond": "new",
    "size": 27,
-   "seen": "2026-12-03"
+   "seen": "2026-12-04"
   },
   "alienware 27 aw2725df, qhd (2560 x 1440), qd-oled, 360hz gaming monitor [sold by shopforbest]": {
    "kind": "monitor",
@@ -2407,6 +2407,22 @@
    "cond": "new",
    "size": 26.5,
    "seen": "2026-12-01"
+  },
+  "samsung 27\" odyssey qd-oled g6 gaming monitor(smartchoice) | qhd 2560 x 1440| 240 hz| 0.03ms | ergonomic stand | pantone validated| glarefree | truebright 300| g-sync + logitech c920 hd pro webcam [sold by clicktech retail private ltd]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": null,
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-12-04"
+  },
+  "samsung 49\" (124.4cm) odyssey oled g9 curved gaming monitor (smartchoice) dual qhd 5120 x 1440|240hz|0.03ms|dci 99%|oled safeguard|freesync premium pro|g-sync + logitech c920 hd pro webcam [sold by clicktech retail private ltd]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": null,
+   "cond": "new",
+   "size": 49,
+   "seen": "2026-12-04"
   }
  },
  "posts": {
@@ -2447,5 +2463,5 @@
   }
  },
  "day": "2026-12-04",
- "calls": 25
+ "calls": 26
 }
