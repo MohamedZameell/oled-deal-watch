@@ -2423,6 +2423,22 @@
    "cond": "new",
    "size": 49,
    "seen": "2026-12-04"
+  },
+  "alienware 27 aw2725df, qhd (2560 x 1440), qd-oled, 360hz gaming monitor [new · sts shop]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "AW2725DF",
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-12-04"
+  },
+  "alienware-aw3225qf 80.01cm (32\") 4k qd-oled gaming monitor, screen coating: anti-reflection, color support: 1.07 billion, response time: 0.03ms(typical), ports: 1x dp1.4, 2x hdmi 2.1, 5x usb 3.2 gen 1": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "AW3225QF",
+   "cond": "new",
+   "size": 32,
+   "seen": "2026-12-04"
   }
  },
  "posts": {
@@ -2463,5 +2479,5 @@
   }
  },
  "day": "2026-12-04",
- "calls": 46
+ "calls": 47
 }
