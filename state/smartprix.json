@@ -144,8 +144,8 @@
   "rows": []
  },
  "pd1d59vk1fv": {
-  "t": "2026-12-05T11:20:55.494Z",
-  "listPrice": 78499,
+  "t": "2026-12-05T11:51:06.667Z",
+  "listPrice": 75199,
   "name": "Samsung Odyssey OLED G9 LS49DG910SWXXL 49 inch Dual Quad HD Gaming Monitor",
   "url": "https://www.smartprix.com/monitors/samsung-odyssey-oled-g9-ls49dg910swxxl-49-ppd1d59vk1fv",
   "drop": 4.9943943,
@@ -268,8 +268,8 @@
   ]
  },
  "pd1orn1gqh1": {
-  "t": "2026-12-05T11:20:55.861Z",
-  "listPrice": 82999,
+  "t": "2026-12-05T11:51:07.113Z",
+  "listPrice": 79499,
   "name": "Samsung Odyssey OLED G8 G80SH 27 inch Ultra HD 4K Gaming Monitor (LS27HG800SWXXL)",
   "url": "https://www.smartprix.com/monitors/samsung-odyssey-oled-g8-g80sh-27-inch-ultra-ppd1orn1gqh1",
   "drop": 1.56695,
@@ -323,8 +323,8 @@
   "rows": []
  },
  "pd1xs9iyxp1": {
-  "t": "2026-12-05T11:20:56.244Z",
-  "listPrice": 91599,
+  "t": "2026-12-05T11:51:07.801Z",
+  "listPrice": 87499,
   "name": "Samsung Odyssey OLED G9 LS49CG930SW 49 inch Dual QHD Ultrawide Curved Monitor",
   "url": "https://www.smartprix.com/monitors/samsung-odyssey-oled-g9-ls49cg930sw-49-inch-ppd1xs9iyxp1",
   "drop": 1.9976476,
@@ -379,21 +379,21 @@
   ]
  },
  "pd10q65ndr9": {
-  "t": "2026-12-05T10:06:22.752Z",
-  "listPrice": 93999,
+  "t": "2026-12-05T11:51:08.174Z",
+  "listPrice": 90399,
   "name": "Samsung Odyssey OLED G8 G80SH 32 inch Ultra HD 4K Gaming Monitor (LS32HG800SWXXL)",
   "url": "https://www.smartprix.com/monitors/samsung-odyssey-oled-g8-32-inch-ultra-hd-ppd10q65ndr9",
   "drop": 0,
   "rows": [
    {
-    "store": "Amazon",
-    "price": 93999,
+    "store": "Flipkart",
+    "price": 90399,
     "stock": "OUT_OF_STOCK",
     "cond": "new",
     "offers": []
    },
    {
-    "store": "Flipkart",
+    "store": "Amazon",
     "price": 93999,
     "stock": "OUT_OF_STOCK",
     "cond": "new",
