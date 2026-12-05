@@ -385,8 +385,8 @@
   "was": 49848
  },
  "bhid|2~MONHR3GZYEZ7X5B9": {
-  "price": 106990,
-  "t": "2026-12-05T16:05:44.011Z"
+  "price": 125000,
+  "t": "2026-12-05T16:40:28.492Z"
  },
  "bhid|63~B0D6GFLPFL": {
   "price": 153399,
@@ -415,24 +415,28 @@
   "t": "2026-11-16T22:40:26.848Z"
  },
  "lst|fk~MONHT2E8NFNVZKV3": {
-  "price": 29999,
-  "t": "2026-11-16T23:25:24.563Z"
+  "price": 30004,
+  "t": "2026-12-05T16:40:28.492Z",
+  "was": 29999
  },
  "lst|flipkart.com/tonzo-218-44-cm-86-inch-4k-ultra-hd-oled-panel-monitor-edla-interactive-flat-display-8gb-128gb-android-14-monitor/p/itm75d4596457a14|flipkart": {
   "price": 152009,
   "t": "2026-11-17T14:56:01.699Z"
  },
  "lst|fk~MONHPKTMCBCPWDTG": {
-  "price": 142219,
-  "t": "2026-11-18T06:55:23.270Z"
+  "price": 142244,
+  "t": "2026-12-05T16:40:28.492Z",
+  "was": 142219
  },
  "lst|fk~MONHS3Y5EBKZFRRG": {
-  "price": 95001,
-  "t": "2026-11-18T06:55:23.270Z"
+  "price": 95004,
+  "t": "2026-12-05T16:40:28.492Z",
+  "was": 95001
  },
  "lst|fk~MONHDA8M4QADDZJC": {
-  "price": 109999,
-  "t": "2026-11-18T06:55:23.270Z"
+  "price": 105499,
+  "t": "2026-12-05T16:40:28.492Z",
+  "was": 109999
  },
  "lst|flipkart.com/tonzo-165-1-cm-65-inch-4k-ultra-hd-oled-panel-monitor-4k-interactive-flat-display-camera-8gb-128gb-android-14-monitor/p/itmaaf87c9df54f1|flipkart": {
   "price": 142219,
@@ -468,8 +472,9 @@
   "t": "2026-11-22T19:10:31.715Z"
  },
  "lst|fk~MONHP486GZFDHWAM": {
-  "price": 95001,
-  "t": "2026-11-22T19:10:31.715Z"
+  "price": 95024,
+  "t": "2026-12-05T16:40:28.492Z",
+  "was": 95001
  },
  "bhid|2~MONHTC8GH3FKZ9TY": {
   "price": 80899,
@@ -504,8 +509,9 @@
   "t": "2026-12-05T09:25:30.102Z"
  },
  "lst|fk~MONHPHPDQUYP7HRV": {
-  "price": 123064,
-  "t": "2026-11-28T11:35:28.076Z"
+  "price": 123108,
+  "t": "2026-12-05T16:40:28.492Z",
+  "was": 123064
  },
  "bhid|63~B0DHCDH19M": {
   "price": 114999,
