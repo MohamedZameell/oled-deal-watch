@@ -2447,6 +2447,14 @@
    "cond": "new",
    "size": 27,
    "seen": "2026-12-04"
+  },
+  "msi mpg 341cqpx qd-oled 34-inch curved oled gaming monitor, 3440 x 1440 (uwqhd), 0.03ms response time, 240hz, true black hdr 400, hdmi, dp port, usb type c, tilt, height adjustable": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "MPG 341CQPX",
+   "cond": "new",
+   "size": 34,
+   "seen": "2026-12-06"
   }
  },
  "posts": {
@@ -2487,5 +2495,5 @@
   }
  },
  "day": "2026-12-06",
- "calls": 0
+ "calls": 1
 }
