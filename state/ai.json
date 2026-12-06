@@ -262,7 +262,7 @@
    "model": "XG2738-2K-OLED",
    "cond": "new",
    "size": 27,
-   "seen": "2026-12-05"
+   "seen": "2026-12-06"
   },
   "asus rog series 68.58 cm (27 inch) full hd oled panel with custom heatsink, intelligent voltage optimization, uniform brightness, displaywidget center, anti-glare gaming monitor (pg27aqdm)": {
    "kind": "monitor",
@@ -2495,5 +2495,5 @@
   }
  },
  "day": "2026-12-06",
- "calls": 1
+ "calls": 2
 }
