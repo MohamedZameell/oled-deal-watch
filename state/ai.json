@@ -2455,6 +2455,22 @@
    "cond": "new",
    "size": 34,
    "seen": "2026-12-07"
+  },
+  "samsung 49 inch 240hz 5120 x 1440 resolution 0.03ms response time oled panel gaming monitors ls49dg930swxxl": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "LS49DG930SWXXL",
+   "cond": "new",
+   "size": 49,
+   "seen": "2026-12-07"
+  },
+  "samsung 49 inch 144hz 5120 x 1440 resolution 0.03ms response time oled panel gaming monitors ls49dg910swxxl": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "LS49DG910SWXXL",
+   "cond": "new",
+   "size": 49,
+   "seen": "2026-12-07"
   }
  },
  "posts": {
@@ -2495,5 +2511,5 @@
   }
  },
  "day": "2026-12-07",
- "calls": 0
+ "calls": 1
 }
