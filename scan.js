@@ -4,7 +4,7 @@
 // Usage: node scan.js [--dry] [--verify-sample]     (rules: rules.js, shop APIs: shops.js, tests: npm test)
 //   --dry            print the digest instead of sending it, and don't persist state
 //   --verify-sample  also run the product-page check on the 3 cheapest listings (tests the verifier)
-//   --community-only only the community feeds (deal channels, Reddit), Telegram pings, no browser or email
+//   --community-only only the community feeds (deal channels), Telegram pings, no browser or email
 // Env: CONFIG, STATE_DIR, CDP_URL (drive an existing browser), BROWSER_CHANNEL (e.g. chrome),
 //      MAIL_VIA_GH (relay mail through that repo's mail.yml), FORCE_EMAIL, DEBUG_ITEMS
 import { chromium } from 'playwright';
@@ -318,18 +318,14 @@ async function scrapeSource(ctx, src, deskCtx = ctx, earlierItems = []) {
 }
 
 // ---------- community posts ----------
-// Deal posts on Reddit / DesiDime / public Telegram channels: catch what the retailer scan can't see
+// Deal posts on DesiDime / public Telegram channels: catch what the retailer scan can't see
 // (the ₹25,680 Samsung corporate-store G5 surfaced on r/IndianGaming first). Plain HTTP, no browser.
 const DEAL_WORDS = /deal|price|sale|drop|offer|steal|discount|lowest|cheap|coupon|clearance|open[\s-]?box|repackag|refurb|₹|\brs\.?\s?\d|\b\d{2,3}k\b/i;
-// Reddit's <content> is HTML escaped once more, so decode, strip tags, and repeat
+// feed text can be HTML escaped twice, so decode, strip tags, and repeat
 const decode = (s) => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&');
 const strip = (s) => s.replace(/<[^>]+>/g, ' ');
 const unhtml = (s) => strip(decode(strip(decode(String(s))))).replace(/\s+/g, ' ').trim();
 const parsers = {
-  // Reddit "new posts" RSS (Atom) of the watched subreddits: one <entry> per post, filtered for OLED below. The JSON API, HTML search and (since 2026-11-10) search.rss answer GitHub IPs with 403; this feed does not
-  reddit: (s) => s.split('<entry>').slice(1).map((e) => ({ id: (e.match(/<id>([^<]+)/) || [])[1], title: unhtml((e.match(/<title>([^<]*)/) || [])[1] || ''),
-    body: unhtml((e.match(/<content[^>]*>([\s\S]*?)<\/content>/) || [])[1] || '').slice(0, 1500), url: (e.match(/<link href="([^"]+)"/) || [])[1],
-    t: (e.match(/<published>([^<]+)/) || [])[1], where: 'r/' + ((e.match(/<category term="([^"]+)"/) || [])[1] || 'reddit') })),
   // DesiDime "new deals" page: every /deals/<slug>-<id> link is a deal post
   desidime: (s) => [...s.matchAll(/<a[^>]+href="(\/deals\/[a-z0-9-]+-(\d+))"[^>]*>([^<]{10,250})<\/a>/g)]
     .map((m) => ({ id: 'dd' + m[2], title: unhtml(m[3]), body: '', url: 'https://www.desidime.com' + m[1], where: 'DesiDime' })),
@@ -360,10 +356,8 @@ async function fetchCommunity() {
     for (const url of src.urls) {
       try {
         let r;
-        for (let i = 0; i < 2; i++) {   // Reddit answers bursts with 429: one slow retry
-          // Reddit answers a browser user-agent from a datacenter IP with 403 (since 2026-11-10) but serves its feeds to a client that names itself
-          const ua = src.kind === 'reddit' ? 'github-actions:oled-deal-watch:v1.0 (personal price watcher)'
-            : 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36';
+        for (let i = 0; i < 2; i++) {   // a feed that answers a burst with 429 gets one slow retry
+          const ua = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36';
           r = await fetch(url, { headers: { 'user-agent': ua, 'accept-language': 'en-IN,en;q=0.9' } });
           if (r.status !== 429) break;
           await new Promise((ok) => setTimeout(ok, 15000));
@@ -372,7 +366,7 @@ async function fetchCommunity() {
         for (const p of parsers[src.kind](await r.text(), src)) {
           if (!p.id || !p.title) continue; n++;
           const text = p.title + ' ' + p.body;
-          // a post must be about an OLED monitor; on Reddit (questions, reviews, flexes) it must also read like a deal
+          // a post must be about an OLED monitor (and, for sources with needDealWords, read like a deal)
           if (!/oled/i.test(text) || !/monitor/i.test(text) && !MONITOR_OK.test(p.title) || NOT_MONITOR.test(p.title.replace(/monitor/ig, ''))) continue;
           if (!/oled|monitor/i.test(p.title) && !modelKey(p.title)) continue;   // OLED only in the body: a PC-build thread, not a deal
           if (src.needDealWords && !DEAL_WORDS.test(text)) continue;

@@ -2,7 +2,7 @@ name: Deal channels
 
 on:
   schedule:
-    # deal-channel / Reddit posts every 15 min between the hourly full scans (which run at :35 and check them too)
+    # deal-channel posts every 15 min between the hourly full scans (which run at :35 and check them too)
     - cron: '5,20,50 * * * *'
   workflow_dispatch:
     inputs:

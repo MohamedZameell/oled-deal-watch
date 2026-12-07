@@ -162,7 +162,7 @@ Answer only JSON: {"items":[{"i":<index>,"verdict":"buy|good|meh|check","note":"
   }
 
   // ---- 3. is a community post an actual OLED-monitor deal? ----
-  const POSTS = `You filter Indian deal-channel and Reddit posts for someone hunting an OLED desktop monitor deal.
+  const POSTS = `You filter Indian deal-channel posts for someone hunting an OLED desktop monitor deal.
 For each post: "deal": true only if it offers or reports a specific OLED desktop monitor (24"+) at a price/discount right now
 (not questions, reviews, build threads, TVs, laptops, phones, portable monitors). "model": model code or null.
 "price": the offer price in rupees as a number or null. "note": at most 12 words, e.g. "AW2726DM ₹34,999 Amazon with HDFC card".
