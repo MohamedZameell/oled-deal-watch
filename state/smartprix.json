@@ -885,5 +885,21 @@
     "offers": []
    }
   ]
+ },
+ "pd1mv20omxg": {
+  "t": "2026-12-07T14:35:45.955Z",
+  "listPrice": 42380,
+  "name": "ViewSonic XG2738-2K-OLED 27 inch Quad HD Gaming Monitor",
+  "url": "https://www.smartprix.com/monitors/viewsonic-xg2738-2k-oled-27-inch-quad-hd-ppd1mv20omxg",
+  "drop": 0,
+  "rows": [
+   {
+    "store": "Amazon",
+    "price": 42380,
+    "stock": "IN_STOCK",
+    "cond": "new",
+    "offers": []
+   }
+  ]
  }
 }
