@@ -2511,6 +2511,14 @@
    "cond": "new",
    "size": 31.5,
    "seen": "2026-12-08"
+  },
+  "msi mag 321up qd-oled x24 31.5 inch 4k uhd 240hz gen 4 gaming monitor": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "321UP",
+   "cond": "new",
+   "size": 31.5,
+   "seen": "2026-12-08"
   }
  },
  "posts": {
@@ -2551,5 +2559,5 @@
   }
  },
  "day": "2026-12-08",
- "calls": 4
+ "calls": 5
 }
