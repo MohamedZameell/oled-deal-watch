@@ -146,7 +146,7 @@
   "rows": []
  },
  "pd1d59vk1fv": {
-  "t": "2026-12-08T15:21:12.768Z",
+  "t": "2026-12-08T21:36:01.260Z",
   "listPrice": 75199,
   "name": "Samsung Odyssey OLED G9 LS49DG910SWXXL 49 inch Dual Quad HD Gaming Monitor",
   "url": "https://www.smartprix.com/monitors/samsung-odyssey-oled-g9-ls49dg910swxxl-49-ppd1d59vk1fv",
@@ -169,7 +169,7 @@
   ]
  },
  "pd17xvre0os": {
-  "t": "2026-12-08T15:21:13.255Z",
+  "t": "2026-12-08T21:36:01.691Z",
   "listPrice": 75499,
   "name": "Samsung Odyssey OLED G7 G73SH 32 inch Ultra HD 4K Gaming Monitor (LS32HG730SWXXL)",
   "url": "https://www.smartprix.com/monitors/samsung-odyssey-oled-g7-g73sh-32-inch-ultra-ppd17xvre0os",
@@ -263,7 +263,7 @@
   ]
  },
  "pd1orn1gqh1": {
-  "t": "2026-12-08T15:21:13.729Z",
+  "t": "2026-12-08T21:36:02.112Z",
   "listPrice": 79499,
   "name": "Samsung Odyssey OLED G8 G80SH 27 inch Ultra HD 4K Gaming Monitor (LS27HG800SWXXL)",
   "url": "https://www.smartprix.com/monitors/samsung-odyssey-oled-g8-g80sh-27-inch-ultra-ppd1orn1gqh1",
@@ -318,7 +318,7 @@
   "rows": []
  },
  "pd1xs9iyxp1": {
-  "t": "2026-12-08T15:21:14.203Z",
+  "t": "2026-12-08T21:36:02.562Z",
   "listPrice": 87499,
   "name": "Samsung Odyssey OLED G9 LS49CG930SW 49 inch Dual QHD Ultrawide Curved Monitor",
   "url": "https://www.smartprix.com/monitors/samsung-odyssey-oled-g9-ls49cg930sw-49-inch-ppd1xs9iyxp1",
@@ -374,7 +374,7 @@
   ]
  },
  "pd10q65ndr9": {
-  "t": "2026-12-08T15:21:14.687Z",
+  "t": "2026-12-08T21:36:02.976Z",
   "listPrice": 90399,
   "name": "Samsung Odyssey OLED G8 G80SH 32 inch Ultra HD 4K Gaming Monitor (LS32HG800SWXXL)",
   "url": "https://www.smartprix.com/monitors/samsung-odyssey-oled-g8-32-inch-ultra-hd-ppd10q65ndr9",
@@ -397,15 +397,15 @@
   ]
  },
  "pd1r8yp2fcz": {
-  "t": "2026-12-08T15:21:15.181Z",
+  "t": "2026-12-08T21:36:03.408Z",
   "listPrice": 92036,
   "name": "Gigabyte Aorus CO49DQ 49 inch DQHD Gaming Monitor",
   "url": "https://www.smartprix.com/monitors/gigabyte-aorus-co49dq-49-inch-dqhd-gaming-ppd1r8yp2fcz",
-  "drop": -0.2013442,
+  "drop": 2.9545622,
   "rows": [
    {
     "store": "Amazon",
-    "price": 95029,
+    "price": 92036,
     "stock": "UNKNOWN",
     "cond": "new",
     "offers": []
@@ -546,11 +546,11 @@
   ]
  },
  "pd1p4zjsa5m": {
-  "t": "2026-12-08T15:21:15.645Z",
+  "t": "2026-12-08T21:36:03.828Z",
   "listPrice": 105499,
   "name": "Samsung M9 M90SF 32 inch Ultra HD 4K QD-OLED Smart Monitor (LS32FM900SWXXL)",
   "url": "https://www.smartprix.com/monitors/samsung-m9-m90sf-32-inch-ultra-hd-4k-smart-ppd1p4zjsa5m",
-  "drop": 2.4714549,
+  "drop": 2.4004757,
   "rows": [
    {
     "store": "Amazon",
@@ -770,7 +770,7 @@
  "pd138v5lk73": {
   "t": "2026-12-08T21:06:26.062Z",
   "listPrice": 155900,
-  "name": "LG 32EP950-B 32 inch Ultra HD 4K Monitor",
+  "name": "LG 32EP950--B 32 inch Ultra HD 4K Monitor",
   "url": "https://www.smartprix.com/monitors/lg-32ep950-b-32-inch-ultra-hd-4k-monitor-ppd138v5lk73",
   "drop": 0,
   "rows": [
