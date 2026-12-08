@@ -2479,6 +2479,14 @@
    "cond": "new",
    "size": 27,
    "seen": "2026-12-08"
+  },
+  "dell alienware aw2725q 27 inch 4k qd-oled gaming monitor": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "AW2725Q",
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-12-08"
   }
  },
  "posts": {
@@ -2519,5 +2527,5 @@
   }
  },
  "day": "2026-12-08",
- "calls": 0
+ "calls": 1
 }
