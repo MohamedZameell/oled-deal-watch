@@ -2487,6 +2487,22 @@
    "cond": "new",
    "size": 27,
    "seen": "2026-12-08"
+  },
+  "dell alienware aw2725d 27 inch 280hz 0.03ms qhd qd-oled gaming monitor": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "AW2725D",
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-12-08"
+  },
+  "dell alienware 34 inch 240hz qd-oled gaming monitor aw3425dw": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "AW3425DW",
+   "cond": "new",
+   "size": 34,
+   "seen": "2026-12-08"
   }
  },
  "posts": {
@@ -2527,5 +2543,5 @@
   }
  },
  "day": "2026-12-08",
- "calls": 1
+ "calls": 3
 }
