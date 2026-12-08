@@ -2503,6 +2503,14 @@
    "cond": "new",
    "size": 34,
    "seen": "2026-12-08"
+  },
+  "msi mag 321up qd-oled 31.5 inch 4k uhd 165hz oled gaming monitor": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "321UP",
+   "cond": "new",
+   "size": 31.5,
+   "seen": "2026-12-08"
   }
  },
  "posts": {
@@ -2543,5 +2551,5 @@
   }
  },
  "day": "2026-12-08",
- "calls": 3
+ "calls": 4
 }
