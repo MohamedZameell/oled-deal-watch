@@ -192,7 +192,7 @@
   ]
  },
  "pd107m0mske": {
-  "t": "2026-12-09T11:35:58.054Z",
+  "t": "2026-12-09T17:51:33.837Z",
   "listPrice": 79999,
   "name": "LG 27GS95QE 27 inch Quad HD Gaming Monitor",
   "url": "https://www.smartprix.com/monitors/lg-27gs95qe-27-inch-quad-hd-gaming-monitor-ppd107m0mske",
@@ -200,8 +200,8 @@
   "rows": [
    {
     "store": "Flipkart",
-    "price": 77999,
-    "stock": "OUT_OF_STOCK",
+    "price": 79999,
+    "stock": "IN_STOCK",
     "cond": "new",
     "offers": []
    },
