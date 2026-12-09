@@ -2118,7 +2118,7 @@
    "model": "LS27HG612SWXXL",
    "cond": "new",
    "size": 27,
-   "seen": "2026-12-08"
+   "seen": "2026-12-09"
   },
   "msi mag 341cqp qd-oled 34 inch 2k uwqhd curved gaming monitor - 1800r, 3440 x 1440 qd-oled panel, 175hz / 0.03ms, 99% dci-p3, δe≤2, displayhdr true black 400, kvm - dp 1.4a, hdmi 2.1, usb type-c dp [sold by clicktech retail private ltd]": {
    "kind": "monitor",
@@ -2527,6 +2527,14 @@
    "cond": "new",
    "size": 55,
    "seen": "2026-12-09"
+  },
+  "dell alienware 34\" curved qd-oled gaming monitor - aw3423dwf, alienfx lighting system, response time 0.1 ms, anti-reflective, [sold by jssdn]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "AW3423DWF",
+   "cond": "new",
+   "size": 34,
+   "seen": "2026-12-09"
   }
  },
  "posts": {
@@ -2567,5 +2575,5 @@
   }
  },
  "day": "2026-12-09",
- "calls": 1
+ "calls": 2
 }
