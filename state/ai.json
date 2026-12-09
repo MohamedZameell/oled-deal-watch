@@ -1206,7 +1206,7 @@
    "model": "LS27DG600SWXXL",
    "cond": "new",
    "size": 27,
-   "seen": "2026-11-25"
+   "seen": "2026-12-09"
   },
   "msi mpg 341cqpx qd-oled 34 inch monitor": {
    "kind": "monitor",
@@ -1294,7 +1294,7 @@
    "model": "34GS95QE-BB.ATRLMUN",
    "cond": "new",
    "size": 34,
-   "seen": "2026-12-05"
+   "seen": "2026-12-09"
   },
   "msi 80.01 cm (32 inch) full hd ips panel gaming monitor (mag321upx qd oled)": {
    "kind": "monitor",
@@ -1318,7 +1318,7 @@
    "model": "MPG 341CQPX QD OLED",
    "cond": "new",
    "size": 34,
-   "seen": "2026-11-29"
+   "seen": "2026-12-09"
   },
   "asus rog strix xg32ucwg 32 inch ultra hd 4k oled monitor": {
    "kind": "monitor",
@@ -1734,7 +1734,7 @@
    "model": null,
    "cond": "new",
    "size": 32,
-   "seen": "2026-11-25"
+   "seen": "2026-12-09"
   },
   "80 cm (32) odyssey oled g8 g80sh 4k 240hz gaming monitor ls32hg800sw [student/business]": {
    "kind": "monitor",
@@ -1758,7 +1758,7 @@
    "model": "165.1",
    "cond": "new",
    "size": 65,
-   "seen": "2026-11-21"
+   "seen": "2026-12-09"
   },
   "learnova 165.1 cm (65 inch) 4k ultra hd oled panel monitor (16)": {
    "kind": "monitor",
@@ -1766,7 +1766,7 @@
    "model": "165.1",
    "cond": "new",
    "size": 65,
-   "seen": "2026-11-21"
+   "seen": "2026-12-09"
   },
   "samsung m9 series 80.3 cm (32 inch) 4k ultra hd led backlit oled panel with in-built speaker, camera 12mp, wi-fi, bluetooth, type-c, dp, usb, vision ai smart monitor (ls32fm900swxxl)": {
    "kind": "monitor",
@@ -1774,7 +1774,7 @@
    "model": "LS32FM900SWXXL",
    "cond": "new",
    "size": 32,
-   "seen": "2026-11-18"
+   "seen": "2026-12-09"
   },
   "aoc q27gazd 27\" qd oled gaming monitor, qhd 2560x1440, 240hz 0.03ms, 1x hdmi 2.0 x1, 1 display port, g-sync compatible, console gaming, zero brightness point": {
    "kind": "monitor",
@@ -2214,7 +2214,7 @@
    "model": null,
    "cond": "new",
    "size": 86,
-   "seen": "2026-12-05"
+   "seen": "2026-12-09"
   },
   "gigabyte aorus fo32u2p 32\" (31.5\") oled, 3840 x 2160 (uhd), 240hz, 0.03 ms (gtg), freesync premium pro, hdr true black 400, kvm": {
    "kind": "monitor",
@@ -2519,6 +2519,14 @@
    "cond": "new",
    "size": 31.5,
    "seen": "2026-12-09"
+  },
+  "learnova 139.7 cm (55 inch) 4k ultra hd oled panel monitor (12)": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "139.7",
+   "cond": "new",
+   "size": 55,
+   "seen": "2026-12-09"
   }
  },
  "posts": {
@@ -2559,5 +2567,5 @@
   }
  },
  "day": "2026-12-09",
- "calls": 0
+ "calls": 1
 }
