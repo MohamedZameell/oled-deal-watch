@@ -402,8 +402,9 @@
   "was": 41999
  },
  "lst|flipkart.com/maxx-electronics-type-digital-signage-81-28-cm-32-inch-full-hd-led-backlit-oled-panel-monitor-maxx-32-inch-indoor-standee/p/itm489978902560e|flipkart": {
-  "price": 29999,
-  "t": "2026-11-16T22:40:26.848Z"
+  "price": 30004,
+  "t": "2026-12-09T10:40:29.391Z",
+  "was": 29999
  },
  "lst|fk~MONHT2E8NFNVZKV3": {
   "price": 30004,
@@ -430,12 +431,14 @@
   "was": 109999
  },
  "lst|flipkart.com/tonzo-165-1-cm-65-inch-4k-ultra-hd-oled-panel-monitor-4k-interactive-flat-display-camera-8gb-128gb-android-14-monitor/p/itmaaf87c9df54f1|flipkart": {
-  "price": 142219,
-  "t": "2026-11-18T06:55:23.270Z"
+  "price": 142244,
+  "t": "2026-12-09T10:40:29.391Z",
+  "was": 142219
  },
  "lst|flipkart.com/learnova-165-1-cm-65-inch-4k-ultra-hd-oled-panel-monitor-16/p/itmdf53ff0dad8ac|flipkart": {
-  "price": 95001,
-  "t": "2026-11-18T06:55:23.270Z"
+  "price": 95004,
+  "t": "2026-12-09T10:40:29.391Z",
+  "was": 95001
  },
  "lst|flipkart.com/samsung-m9-series-80-3-cm-32-inch-4k-ultra-hd-led-backlit-oled-panel-in-built-speaker-camera-12mp-wi-fi-bluetooth-type-c-dp-usb-vision-ai-smart-monitor-ls32fm900swxxl/p/itm02497dd56fbd3|flipkart": {
   "price": 285000,
@@ -541,5 +544,9 @@
  "bhid|63~B0D685SYKN": {
   "price": 109990,
   "t": "2026-12-06T07:25:32.496Z"
+ },
+ "lst|flipkart.com/learnova-139-7-cm-55-inch-4k-ultra-hd-oled-panel-monitor-12/p/itm05567e951c52e|flipkart": {
+  "price": 95024,
+  "t": "2026-12-09T10:40:29.391Z"
  }
 }
