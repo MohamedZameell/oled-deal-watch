@@ -1,5 +1,5 @@
 {
- "t": "2026-12-09T07:36:39.105Z",
+ "t": "2026-12-09T07:55:28.457Z",
  "items": [
   {
    "key": "AW2726DM",
@@ -12,16 +12,6 @@
    "url": "https://www.amazon.in/dp/B0GYG3VLMR"
   },
   {
-   "key": "27G80SH",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 79499,
-   "risky": false,
-   "title": "Samsung Odyssey OLED G8 Gaming Monitor (27\") 4K UHD, 240 Hz, 0.03ms(GTG), G-Sync, FreeSync Premium Pro, DP, HDMI, USB Ports, Height, Tilt, Swivel, Pivot Adjust Stand, (LS27HG800SWXXL, Silver)",
-   "url": "https://www.amazon.in/dp/B0H41XJ8JF"
-  },
-  {
    "key": "AW2725D",
    "generic": false,
    "source": "Amazon.in",
@@ -32,24 +22,14 @@
    "url": "https://www.amazon.in/dp/B0FHB4KWBF"
   },
   {
-   "key": "49G93SD",
+   "key": "27G80SH",
    "generic": false,
    "source": "Amazon.in",
    "retailer": "amazon",
-   "price": 87499,
+   "price": 79499,
    "risky": false,
-   "title": "Samsung 49\" (124.4cm) Odyssey OLED G9 Curved Gaming Monitor (Smartchoice) Dual QHD 5120 x 1440|240Hz|0.03ms|DCI 99%|OLED Safeguard|FreeSync Premium Pro|G-Sync| HDR10+ Gaming|HAS|LS49DG930SWXXL|Silver",
-   "url": "https://www.amazon.in/dp/B0F99Y979X"
-  },
-  {
-   "key": "32G80SH",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 90399,
-   "risky": false,
-   "title": "Samsung Odyssey OLED G8 Gaming Monitor 80cm (32\") UHD, 240 Hz, 0.03ms(GTG), FreeSync Premium Pro, DP, HDMI, USB Hub, Height, Tilt, Swivel, Pivot Adjust Stand, (LS32HG800SWXXL, Silver)",
-   "url": "https://www.amazon.in/dp/B0H1CNLNZ5"
+   "title": "Samsung Odyssey OLED G8 Gaming Monitor (27\") 4K UHD, 240 Hz, 0.03ms(GTG), G-Sync, FreeSync Premium Pro, DP, HDMI, USB Ports, Height, Tilt, Swivel, Pivot Adjust Stand, (LS27HG800SWXXL, Silver)",
+   "url": "https://www.amazon.in/dp/B0H41XJ8JF"
   },
   {
    "key": "XG27ACDMS",
@@ -62,6 +42,26 @@
    "url": "https://www.amazon.in/dp/B0FQV3222X"
   },
   {
+   "key": "32G80SH",
+   "generic": false,
+   "source": "Amazon.in",
+   "retailer": "amazon",
+   "price": 90399,
+   "risky": false,
+   "title": "Samsung Odyssey OLED G8 Gaming Monitor 80cm (32\") UHD, 240 Hz, 0.03ms(GTG), FreeSync Premium Pro, DP, HDMI, USB Hub, Height, Tilt, Swivel, Pivot Adjust Stand, (LS32HG800SWXXL, Silver)",
+   "url": "https://www.amazon.in/dp/B0H1CNLNZ5"
+  },
+  {
+   "key": "49G93SD",
+   "generic": false,
+   "source": "Amazon.in",
+   "retailer": "amazon",
+   "price": 87499,
+   "risky": false,
+   "title": "Samsung 49\" (124.4cm) Odyssey OLED G9 Curved Gaming Monitor (Smartchoice) Dual QHD 5120 x 1440|240Hz|0.03ms|DCI 99%|OLED Safeguard|FreeSync Premium Pro|G-Sync| HDR10+ Gaming|HAS|LS49DG930SWXXL|Silver",
+   "url": "https://www.amazon.in/dp/B0F99Y979X"
+  },
+  {
    "key": "AI 68CEGACBIN",
    "generic": false,
    "source": "Amazon.in",
@@ -72,16 +72,6 @@
    "url": "https://www.amazon.in/dp/B0HFN6Y3RH"
   },
   {
-   "key": "27GX790A",
-   "generic": false,
-   "source": "Amazon (direct)",
-   "retailer": "amazon",
-   "price": 79900,
-   "risky": false,
-   "title": "LG 27GX790A-B 27-inch Ultragear OLED Gaming Monitor QHD 1440p 480Hz",
-   "url": "https://www.amazon.in/dp/B0DYVNZR13"
-  },
-  {
    "key": "MPG341CQPX",
    "generic": false,
    "source": "Amazon.in",
@@ -90,6 +80,16 @@
    "risky": false,
    "title": "MSI MPG 341CQPX QD-OLED 34 Inch 2K UWQHD Curved Gaming Monitor - 3440 x 1440(21:9) QD-OLED Panel, 240Hz / 0.03ms, 99.3% DCI-P3, ΔE≤2, DisplayHDR True Black 400, DP 1.4a, HDMI 2.1, USB Type C(PD:98W)",
    "url": "https://www.amazon.in/dp/B0DKNZSP3Q"
+  },
+  {
+   "key": "27GX790A",
+   "generic": false,
+   "source": "Amazon (direct)",
+   "retailer": "amazon",
+   "price": 79900,
+   "risky": false,
+   "title": "LG 27GX790A-B 27-inch Ultragear OLED Gaming Monitor QHD 1440p 480Hz",
+   "url": "https://www.amazon.in/dp/B0DYVNZR13"
   },
   {
    "key": "AW3225QF",
@@ -984,7 +984,7 @@
   {
    "key": "XG32UCWG",
    "generic": false,
-   "source": "BuyHatke · Flipkart",
+   "source": "Flipkart",
    "retailer": "flipkart",
    "price": 106990,
    "risky": false,
@@ -1132,16 +1132,6 @@
    "url": "https://www.amazon.in/dp/B0D7HHPW2W"
   },
   {
-   "key": "XG2738",
-   "generic": false,
-   "source": "Smartprix · Amazon",
-   "retailer": "amazon",
-   "price": 42380,
-   "risky": false,
-   "title": "ViewSonic XG2738-2K-OLED 27 inch Quad HD Gaming Monitor",
-   "url": "https://www.smartprix.com/monitors/viewsonic-xg2738-2k-oled-27-inch-quad-hd-ppd1mv20omxg"
-  },
-  {
    "key": "AI MOBIUZEX271QZ",
    "generic": false,
    "source": "Amazon (direct)",
@@ -1150,6 +1140,16 @@
    "risky": false,
    "title": "BenQ MOBIUZ EX271QZ 27”(Smartchoice) 2K QHD 3rd Gen QD-OLED 500Hz Gaming Monitor| 0.03ms GtG|HDMI 2.1, DP 1.4|USB-C|99% DCI-P3|AMD FreeSync Premium Pro|Height,Swivel, Tilt Adjustable(White)",
    "url": "https://www.amazon.in/dp/B0GXVHF621"
+  },
+  {
+   "key": "XG2738",
+   "generic": false,
+   "source": "Smartprix · Amazon",
+   "retailer": "amazon",
+   "price": 42380,
+   "risky": false,
+   "title": "ViewSonic XG2738-2K-OLED 27 inch Quad HD Gaming Monitor",
+   "url": "https://www.smartprix.com/monitors/viewsonic-xg2738-2k-oled-27-inch-quad-hd-ppd1mv20omxg"
   },
   {
    "key": "27G50SF",
@@ -1162,14 +1162,14 @@
    "url": "https://www.amazon.in/dp/B0G12R9WG3"
   },
   {
-   "key": "AI 32\"OLED4KODYSSEYG7",
+   "key": "AW2725DF",
    "generic": false,
    "source": "Amazon (direct)",
    "retailer": "amazon",
-   "price": 75499,
+   "price": 95990,
    "risky": false,
-   "title": "Samsung 32\" OLED 4K Odyssey G7 Gaming Monitor (Smartchoice)|UHD 3840 x 2160|4K 165Hz / FHD 330 Hz|0.03ms|Pantone Validated||Ergonomic Stand|FreeSync P",
-   "url": "https://www.amazon.in/dp/B0H1CTHJDW"
+   "title": "Alienware 27 AW2725DF, QHD (2560 x 1440), QD-OLED, 360Hz Gaming Monitor [sold by ShopForBest]",
+   "url": "https://www.amazon.in/dp/B0CZSGWLD5"
   },
   {
    "key": "XG27AQDMG",
@@ -1182,16 +1182,6 @@
    "url": "https://www.amazon.in/dp/B0CZWM44QP"
   },
   {
-   "key": "AW2725DF",
-   "generic": false,
-   "source": "Amazon (direct)",
-   "retailer": "amazon",
-   "price": 95990,
-   "risky": false,
-   "title": "Alienware 27 AW2725DF, QHD (2560 x 1440), QD-OLED, 360Hz Gaming Monitor [sold by ShopForBest]",
-   "url": "https://www.amazon.in/dp/B0CZSGWLD5"
-  },
-  {
    "key": "FO32U2P",
    "generic": false,
    "source": "Amazon (direct)",
@@ -1200,6 +1190,16 @@
    "risky": false,
    "title": "GIGABYTE AORUS FO32U2P 32\" (31.5\") OLED, 3840 x 2160 (UHD), 240Hz, 0.03 ms (GTG), FreeSync Premium Pro, HDR True Black 400, KVM",
    "url": "https://www.amazon.in/dp/B0DHCDH19M"
+  },
+  {
+   "key": "AI 32\"OLED4KODYSSEYG7",
+   "generic": false,
+   "source": "Amazon (direct)",
+   "retailer": "amazon",
+   "price": 75499,
+   "risky": false,
+   "title": "Samsung 32\" OLED 4K Odyssey G7 Gaming Monitor (Smartchoice)|UHD 3840 x 2160|4K 165Hz / FHD 330 Hz|0.03ms|Pantone Validated||Ergonomic Stand|FreeSync P",
+   "url": "https://www.amazon.in/dp/B0H1CTHJDW"
   },
   {
    "key": "27G61SH",
