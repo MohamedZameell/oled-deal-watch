@@ -2382,7 +2382,7 @@
    "model": "AW2725DF",
    "cond": "new",
    "size": 27,
-   "seen": "2026-12-09"
+   "seen": "2026-12-10"
   },
   "alienware 27 aw2725df, qhd (2560 x 1440), qd-oled, 360hz gaming monitor [sold by shopforbest]": {
    "kind": "monitor",
@@ -2430,7 +2430,7 @@
    "model": "AW2725DF",
    "cond": "new",
    "size": 27,
-   "seen": "2026-12-08"
+   "seen": "2026-12-10"
   },
   "alienware-aw3225qf 80.01cm (32\") 4k qd-oled gaming monitor, screen coating: anti-reflection, color support: 1.07 billion, response time: 0.03ms(typical), ports: 1x dp1.4, 2x hdmi 2.1, 5x usb 3.2 gen 1": {
    "kind": "monitor",
@@ -2559,6 +2559,14 @@
    "cond": "new",
    "size": 32,
    "seen": "2026-12-09"
+  },
+  "alienware 27 aw2725df, qhd (2560 x 1440), qd-oled, 360hz gaming monitor [new · atlantic basket]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "AW2725DF",
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-12-10"
   }
  },
  "posts": {
@@ -2606,5 +2614,5 @@
   }
  },
  "day": "2026-12-10",
- "calls": 1
+ "calls": 2
 }
