@@ -2567,6 +2567,14 @@
    "cond": "new",
    "size": 27,
    "seen": "2026-12-10"
+  },
+  "alienware 27 aw2725df, qhd (2560 x 1440), qd-oled, 360hz gaming monitor [new · atlantic basket] [sold by shopforbest]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "AW2725DF",
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-12-10"
   }
  },
  "posts": {
@@ -2614,5 +2622,5 @@
   }
  },
  "day": "2026-12-10",
- "calls": 2
+ "calls": 3
 }
