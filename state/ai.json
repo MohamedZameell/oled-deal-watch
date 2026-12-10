@@ -1166,7 +1166,7 @@
    "model": "PG27AQDM",
    "cond": "new",
    "size": 27,
-   "seen": "2026-12-09"
+   "seen": "2026-12-10"
   },
   "lg 27gx790a-b 27-inch ultragear oled gaming monitor qhd 1440p 480hz [new · amazeo my pride]": {
    "kind": "monitor",
@@ -2596,8 +2596,15 @@
    "price": 0,
    "note": "Question about Samsung G6 vs Alienware 2726D QD-OLED, not a deal",
    "t": "2026-11-15"
+  },
+  "tgtechenclavedeals/1707": {
+   "deal": true,
+   "model": "AW3225QF",
+   "price": 80000,
+   "note": "Alienware AW3:2 32\" 4K 240Hz QD- OLED – Dell Warranty ₹80,000 Used - Like New Bengaluru, Karnataka",
+   "t": "2026-12-10"
   }
  },
  "day": "2026-12-10",
- "calls": 0
+ "calls": 1
 }
