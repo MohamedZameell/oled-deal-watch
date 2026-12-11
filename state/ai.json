@@ -2575,6 +2575,14 @@
    "cond": "new",
    "size": 27,
    "seen": "2026-12-11"
+  },
+  "asus rog strix oled xg27acdms gaming monitor ― 27-inch (26.5-inch viewable) 1440p qd-oled panel, 280 hz, 0.03 ms, custom heatsink, neo proximity sensor, oled care pro, g-sync® compatible, 99% dci-p3 [new · clicktech retail private ltd]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "XG27ACDMS",
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-12-11"
   }
  },
  "posts": {
@@ -2622,5 +2630,5 @@
   }
  },
  "day": "2026-12-11",
- "calls": 0
+ "calls": 1
 }
