@@ -48,8 +48,8 @@
   "t": "2026-11-19T11:45:37.279Z"
  },
  "bhid|63~B0FHB4KWBF": {
-  "price": 64000,
-  "t": "2026-12-03T00:25:46.361Z"
+  "price": 48728,
+  "t": "2026-12-11T22:50:41.022Z"
  },
  "bhid|63~B0F99Y979X": {
   "price": 87499,
@@ -147,14 +147,23 @@
   "price": 91998,
   "t": "2026-11-11T22:30:37.059Z"
  },
- "log": [],
+ "log": [
+  {
+   "title": "Alienware AW2725D 27\" (68.58 cm) QD-OLED Gaming Monitor with 280Hz Refresh Rate, 0.03ms Response, NVIDIA G-SYNC Compatible, HDCP Supported, Interstellar Indigo Design & Adjustable Stand",
+   "price": 48728,
+   "why": "new all-time low (was ₹51,956) (BuyHatke price, stock not confirmed: check before buying)",
+   "where": "Amazon",
+   "url": "https://www.amazon.in/dp/B0FHB4KWBF",
+   "t": "2026-12-11T22:50:41.022Z"
+  }
+ ],
  "AW2726DM|amazon": {
   "price": 33728,
   "t": "2026-11-02T20:05:19.692Z"
  },
  "AW2725D|amazon": {
-  "price": 48304,
-  "t": "2026-11-02T20:05:19.692Z"
+  "price": 48728,
+  "t": "2026-12-11T22:50:41.022Z"
  },
  "49G93SD|amazon": {
   "price": 73728,
@@ -371,9 +380,9 @@
   "was": 66799
  },
  "lst|az~B0HDSDG9RL": {
-  "price": 48775,
-  "t": "2026-12-11T19:40:44.611Z",
-  "was": 47848
+  "price": 48931,
+  "t": "2026-12-11T22:50:41.022Z",
+  "was": 48775
  },
  "bhid|2~MONHR3GZYEZ7X5B9": {
   "price": 106990,
