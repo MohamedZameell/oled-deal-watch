@@ -1,6 +1,6 @@
 {
  "pd1wepqkzkb": {
-  "t": "2026-12-11T09:20:52.027Z",
+  "t": "2026-12-11T15:35:54.304Z",
   "listPrice": 31220,
   "name": "Asus ZenScreen OLED MQ16FC 16 inch WUXGA Portable Monitor",
   "url": "https://www.smartprix.com/monitors/asus-zenscreen-oled-mq16fc-16-inch-wuxga-ppd1wepqkzkb",
@@ -8,11 +8,11 @@
   "rows": []
  },
  "pd1lvg3mewi": {
-  "t": "2026-12-11T09:20:52.462Z",
+  "t": "2026-12-11T15:35:54.746Z",
   "listPrice": 36499,
   "name": "Samsung Odyssey G5 LS27FG502SW 27 inch Quad HD QD-OLED Monitor",
   "url": "https://www.smartprix.com/monitors/samsung-odyssey-g5-ls27fg502sw-27-inch-quad-ppd1lvg3mewi",
-  "drop": 6.162856,
+  "drop": 5.887831,
   "rows": [
    {
     "store": "Amazon",
@@ -24,7 +24,7 @@
   ]
  },
  "pd1kml1l2fw": {
-  "t": "2026-12-11T09:20:52.925Z",
+  "t": "2026-12-11T15:35:55.195Z",
   "listPrice": 40549,
   "name": "Alienware AW2726DM 27 inch WQHD QD OLED Monitor",
   "url": "https://www.smartprix.com/monitors/alienware-aw2726dm-27-inch-wqhd-qd-oled-monitor-ppd1kml1l2fw",
@@ -58,11 +58,11 @@
   ]
  },
  "pd1m7m989hl": {
-  "t": "2026-12-11T11:21:10.069Z",
-  "listPrice": 47848,
+  "t": "2026-12-11T15:35:55.644Z",
+  "listPrice": 48931,
   "name": "Samsung Odyssey G6 G61SH 27 inch QD-OLED Gaming Monitor (LS27HG612SWXXL)",
   "url": "https://www.smartprix.com/monitors/samsung-odyssey-g6-g61sh-27-inch-qd-oled-ppd1m7m989hl",
-  "drop": 0.5010963,
+  "drop": 0.6161324,
   "rows": [
    {
     "store": "Amazon",
@@ -880,15 +880,15 @@
   ]
  },
  "pd1mv20omxg": {
-  "t": "2026-12-11T12:50:56.040Z",
-  "listPrice": 42380,
+  "t": "2026-12-11T15:35:56.005Z",
+  "listPrice": 49999,
   "name": "ViewSonic XG2738-2K-OLED 27 inch Quad HD Gaming Monitor",
   "url": "https://www.smartprix.com/monitors/viewsonic-xg2738-2k-oled-27-inch-quad-hd-ppd1mv20omxg",
-  "drop": 0,
+  "drop": -17.97782,
   "rows": [
    {
     "store": "Amazon",
-    "price": 42380,
+    "price": 49999,
     "stock": "IN_STOCK",
     "cond": "new",
     "offers": []
