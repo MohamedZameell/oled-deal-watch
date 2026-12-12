@@ -247,16 +247,23 @@
   "rows": []
  },
  "pd1btl9e4wn": {
-  "t": "2026-12-12T15:05:56.189Z",
-  "listPrice": 76938,
+  "t": "2026-12-12T19:20:54.955Z",
+  "listPrice": 81849,
   "name": "Asus ROG Swift PG27AQDM 27 inch Quad HD Gaming Monitor",
   "url": "https://www.smartprix.com/monitors/asus-rog-swift-pg27aqdm-27-inch-quad-hd-gaming-ppd1btl9e4wn",
-  "drop": -0.05822217,
+  "drop": 5.9453444,
   "rows": [
    {
     "store": "Amazon",
-    "price": 81849,
+    "price": 76938,
     "stock": "UNKNOWN",
+    "cond": "new",
+    "offers": []
+   },
+   {
+    "store": "Flipkart",
+    "price": 82990,
+    "stock": "OUT_OF_STOCK",
     "cond": "new",
     "offers": []
    }
@@ -672,7 +679,7 @@
   ]
  },
  "pd1b3j4li6r": {
-  "t": "2026-12-12T13:05:51.836Z",
+  "t": "2026-12-12T19:20:55.643Z",
   "listPrice": 124900,
   "name": "LG 32GS95UE-B 32 inch Ultra HD 4K Monitor",
   "url": "https://www.smartprix.com/monitors/lg-32gs95ue-b-32-inch-ultra-hd-4k-monitor-ppd1b3j4li6r",
