@@ -2591,6 +2591,14 @@
    "cond": "new",
    "size": 27,
    "seen": "2026-12-13"
+  },
+  "maxx electronics i-type digital standee 81.28 cm (32 inch) full hd led backlit oled panel monitor (32\" i type digital standee)": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": null,
+   "cond": "new",
+   "size": 32,
+   "seen": "2026-12-13"
   }
  },
  "posts": {
@@ -2638,5 +2646,5 @@
   }
  },
  "day": "2026-12-13",
- "calls": 1
+ "calls": 2
 }
