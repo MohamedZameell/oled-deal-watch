@@ -1,6 +1,6 @@
 {
  "pd1wepqkzkb": {
-  "t": "2026-12-13T11:20:42.473Z",
+  "t": "2026-12-13T17:35:56.251Z",
   "listPrice": 31220,
   "name": "Asus ZenScreen OLED MQ16FC 16 inch WUXGA Portable Monitor",
   "url": "https://www.smartprix.com/monitors/asus-zenscreen-oled-mq16fc-16-inch-wuxga-ppd1wepqkzkb",
@@ -8,11 +8,11 @@
   "rows": []
  },
  "pd1lvg3mewi": {
-  "t": "2026-12-13T11:20:42.906Z",
+  "t": "2026-12-13T17:35:56.734Z",
   "listPrice": 36499,
   "name": "Samsung Odyssey G5 LS27FG502SW 27 inch Quad HD QD-OLED Monitor",
   "url": "https://www.smartprix.com/monitors/samsung-odyssey-g5-ls27fg502sw-27-inch-quad-ppd1lvg3mewi",
-  "drop": 5.6116996,
+  "drop": 5.334008,
   "rows": [
    {
     "store": "Amazon",
@@ -24,7 +24,7 @@
   ]
  },
  "pd1kml1l2fw": {
-  "t": "2026-12-13T11:20:43.289Z",
+  "t": "2026-12-13T17:35:57.208Z",
   "listPrice": 40549,
   "name": "Alienware AW2726DM 27 inch WQHD QD OLED Monitor",
   "url": "https://www.smartprix.com/monitors/alienware-aw2726dm-27-inch-wqhd-qd-oled-monitor-ppd1kml1l2fw",
@@ -466,22 +466,22 @@
   ]
  },
  "pd1u9vzjaw2": {
-  "t": "2026-12-13T11:20:43.675Z",
+  "t": "2026-12-13T17:35:57.734Z",
   "listPrice": 85485,
   "name": "LG 34GS95QE 34 inch WQHD Gaming Monitor",
   "url": "https://www.smartprix.com/monitors/lg-34gs95qe-34-inch-ultra-hd-4k-gaming-monitor-ppd1u9vzjaw2",
   "drop": 0,
   "rows": [
    {
-    "store": "Flipkart",
-    "price": 104999,
-    "stock": "IN_STOCK",
+    "store": "Amazon",
+    "price": 85485,
+    "stock": "OUT_OF_STOCK",
     "cond": "new",
     "offers": []
    },
    {
-    "store": "Amazon",
-    "price": 85485,
+    "store": "Flipkart",
+    "price": 104999,
     "stock": "OUT_OF_STOCK",
     "cond": "new",
     "offers": []
