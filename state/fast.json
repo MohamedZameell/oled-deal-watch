@@ -147,7 +147,16 @@
   "price": 91998,
   "t": "2026-11-11T22:30:37.059Z"
  },
- "log": [],
+ "log": [
+  {
+   "title": "LG 27 inch Ultragear OLED QHD Gaming Monitor(2560 x 1440) 240Hz, 0.03ms, G-Sync Compatible, AMD FreeSync™, 1.5M:1 Contrast Ratio, HDR True Black 400, virtually Borderless,Height, Pivot,Tilt,27GS95QE",
+   "price": 56799,
+   "why": "new all-time low (was ₹61,245)",
+   "where": "Amazon",
+   "url": "https://www.amazon.in/dp/B0D7HHPW2W",
+   "t": "2026-12-14T02:10:28.936Z"
+  }
+ ],
  "AW2726DM|amazon": {
   "price": 33728,
   "t": "2026-11-02T20:05:19.692Z"
@@ -350,8 +359,8 @@
   "was": 68304
  },
  "bhid|63~B0D7HHPW2W": {
-  "price": 61245,
-  "t": "2026-12-12T02:00:41.864Z"
+  "price": 56799,
+  "t": "2026-12-14T02:10:28.936Z"
  },
  "bhid|63~B0BP94J8VD": {
   "price": 167177,
@@ -550,8 +559,8 @@
   "t": "2026-12-09T10:40:29.391Z"
  },
  "27GS95QE|amazon": {
-  "price": 61245,
-  "t": "2026-12-12T02:00:41.864Z"
+  "price": 56799,
+  "t": "2026-12-14T02:10:28.936Z"
  },
  "lst|flipkart.com/maxx-electronics-i-type-digital-standee-81-28-cm-32-inch-full-hd-led-backlit-oled-panel-monitor-32-type-standee/p/itmb63c5f2ed65ff|flipkart": {
   "price": 39998,
