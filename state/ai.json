@@ -2599,6 +2599,14 @@
    "cond": "new",
    "size": 32,
    "seen": "2026-12-14"
+  },
+  "dell alienware 27 inch 360hz qd-oled gaming monitor aw2725df": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "AW2725DF",
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-12-14"
   }
  },
  "posts": {
@@ -2646,5 +2654,5 @@
   }
  },
  "day": "2026-12-14",
- "calls": 0
+ "calls": 1
 }
