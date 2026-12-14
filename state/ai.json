@@ -2615,6 +2615,22 @@
    "cond": "new",
    "size": 32,
    "seen": "2026-12-14"
+  },
+  "samsung 27\" odyssey oled g8 gaming monitor, 4k uhd, 240 hz, 0.03ms, type-c 98w charging, glare free, hdr10+ gaming, freesync premium pro, dp, hdmi, ergonomic stand (ls27hg800swxxl, silver)": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "LS27HG800SWXXL",
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-12-14"
+  },
+  "samsung 32\" (80cm) odyssey oled g8 gaming monitor, 4k uhd, 240 hz, 0.03ms, type-c 98w charging, glare free, hdr10+ gaming, freesync premium pro, dp, hdmi, ergonomic stand (ls32hg800swxxl, silver) [new · pc parts and solutions]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "LS32HG800SWXXL",
+   "cond": "new",
+   "size": 32,
+   "seen": "2026-12-14"
   }
  },
  "posts": {
@@ -2662,5 +2678,5 @@
   }
  },
  "day": "2026-12-14",
- "calls": 3
+ "calls": 4
 }
