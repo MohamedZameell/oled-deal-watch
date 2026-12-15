@@ -1,6 +1,6 @@
 {
  "pd1wepqkzkb": {
-  "t": "2026-12-14T18:06:15.429Z",
+  "t": "2026-12-15T00:20:44.256Z",
   "listPrice": 31220,
   "name": "Asus ZenScreen OLED MQ16FC 16 inch WUXGA Portable Monitor",
   "url": "https://www.smartprix.com/monitors/asus-zenscreen-oled-mq16fc-16-inch-wuxga-ppd1wepqkzkb",
@@ -24,20 +24,18 @@
   ]
  },
  "pd1kml1l2fw": {
-  "t": "2026-12-14T18:06:15.979Z",
+  "t": "2026-12-15T00:20:44.655Z",
   "listPrice": 40549,
   "name": "Alienware AW2726DM 27 inch WQHD QD OLED Monitor",
   "url": "https://www.smartprix.com/monitors/alienware-aw2726dm-27-inch-wqhd-qd-oled-monitor-ppd1kml1l2fw",
-  "drop": -0.96173435,
+  "drop": -0.9063361,
   "rows": [
    {
     "store": "Amazon",
     "price": 40549,
     "stock": "UNKNOWN",
     "cond": "new",
-    "offers": [
-     "You pay 39549  with coupon"
-    ]
+    "offers": []
    }
   ]
  },
@@ -357,7 +355,7 @@
   ]
  },
  "pd1vtlwjnrr": {
-  "t": "2026-12-14T18:06:16.698Z",
+  "t": "2026-12-15T00:20:45.336Z",
   "listPrice": 91999,
   "name": "Philips Evnia 34M2C8600 34 inch QD OLED Monitor",
   "url": "https://www.smartprix.com/monitors/philips-evnia-34-inch-wqhd-lcd-monitor-ppd1vtlwjnrr",
@@ -466,7 +464,7 @@
   ]
  },
  "pd1u9vzjaw2": {
-  "t": "2026-12-14T18:06:17.070Z",
+  "t": "2026-12-15T00:20:45.681Z",
   "listPrice": 104999,
   "name": "LG 34GS95QE 34 inch WQHD Gaming Monitor",
   "url": "https://www.smartprix.com/monitors/lg-34gs95qe-34-inch-ultra-hd-4k-gaming-monitor-ppd1u9vzjaw2",
@@ -887,7 +885,7 @@
   ]
  },
  "pd1mv20omxg": {
-  "t": "2026-12-14T18:06:16.336Z",
+  "t": "2026-12-15T00:20:44.998Z",
   "listPrice": 43372,
   "name": "ViewSonic XG2738-2K-OLED 27 inch Quad HD Gaming Monitor",
   "url": "https://www.smartprix.com/monitors/viewsonic-xg2738-2k-oled-27-inch-quad-hd-ppd1mv20omxg",
