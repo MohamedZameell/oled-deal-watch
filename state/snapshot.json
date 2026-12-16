@@ -1,5 +1,5 @@
 {
- "t": "2026-12-16T21:37:55.268Z",
+ "t": "2026-12-16T21:52:47.795Z",
  "items": [
   {
    "key": "AW2726DM",
@@ -102,6 +102,16 @@
    "url": "https://www.amazon.in/dp/B0HFN6Y3RH"
   },
   {
+   "key": "AW3225QF",
+   "generic": false,
+   "source": "Amazon.in",
+   "retailer": "amazon",
+   "price": 112000,
+   "risky": false,
+   "title": "Alienware-AW3225QF 80.01cm (32\") 4K QD-OLED Gaming Monitor, Screen Coating: Anti-Reflection, Color Support: 1.07 Billion, Response Time: 0.03ms(typical), Ports: 1x DP1.4, 2x HDMI 2.1, 5x USB 3.2 Gen 1",
+   "url": "https://www.amazon.in/dp/B0CVQGSRZ9"
+  },
+  {
    "key": "AW2725D",
    "generic": false,
    "source": "Amazon.in · other sellers",
@@ -202,6 +212,16 @@
    "url": "https://elitehubs.com/products/asus-rog-strix-xg27acdms-27-inch-2k-qhd-280hz-qd-oled-panel-99-srgb-0-03ms-nvidia-gsync-gaming-monitor"
   },
   {
+   "key": "27G50SF",
+   "generic": false,
+   "source": "Elitehubs",
+   "retailer": "elitehubs",
+   "price": 37998,
+   "risky": false,
+   "title": "SAMSUNG Odyssey G5 LS27FG502SWXXL 27 Inch 2K QHD 180Hz Oled Panel 99% SRGB 0.03MS NVIDIA GSync Gaming Monitor",
+   "url": "https://elitehubs.com/products/samsung-odyssey-g5-ls27fg502swxxl-27-inch-2k-qhd-180hz-oled-panel-99-srgb-0-03ms-nvidia-gsync-gaming-monitor"
+  },
+  {
    "key": "MAG341CQP",
    "generic": false,
    "source": "Elitehubs",
@@ -210,6 +230,16 @@
    "risky": false,
    "title": "MSI MAG 341CQP-QD 34 Inch 2K QHD 175Hz OLED Panel 139% SRGB 0.03MS AMD Freesync Gaming Monitor",
    "url": "https://elitehubs.com/products/msi-mag-341cqp-qd-34-inch-2k-uhd-175hz-oled-panel-139-srgb-0-03ms-amd-freesync-gaming-monitor"
+  },
+  {
+   "key": "MPG341CQPX",
+   "generic": false,
+   "source": "Elitehubs",
+   "retailer": "elitehubs",
+   "price": 75998,
+   "risky": false,
+   "title": "MSI MPG 341CQPX 34 Inch 2K QHD 240Hz OLED Panel 139% SRGB 0.03 MS AMD Freesync OLED Gaming Monitor",
+   "url": "https://elitehubs.com/products/msi-mpg-341cqpx-34-inch-2k-qhd-240hz-oled-panel-139-srgb-0-03-ms-amd-freesync-oled-gaming-monitor"
   },
   {
    "key": "EX271UZ",
@@ -1140,16 +1170,6 @@
    "risky": false,
    "title": "ViewSonic XG2738-2K-OLED 27-inch QHD QD-OLED Gaming Monitor | 240Hz Refresh Rate | 0.03ms GTG | HDR10 | Ergonomic Adjustable Stand| AMD FreeSync | NVIDIA G-SYNC Compatible | HDMI",
    "url": "https://www.amazon.in/dp/B0GL83RWPV"
-  },
-  {
-   "key": "AW3225QF",
-   "generic": false,
-   "source": "Amazon (direct)",
-   "retailer": "amazon",
-   "price": 112000,
-   "risky": false,
-   "title": "Alienware-AW3225QF 80.01cm (32\") 4K QD-OLED Gaming Monitor, Screen Coating: Anti-Reflection, Color Support: 1.07 Billion, Response Time: 0.03ms(typical), Ports: 1x DP1.4, 2x HDMI 2.1, 5x USB 3.2 Gen 1",
-   "url": "https://www.amazon.in/dp/B0CVQGSRZ9"
   },
   {
    "key": "XG27AQDMG",
