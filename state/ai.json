@@ -2639,6 +2639,14 @@
    "cond": "new",
    "size": 26.5,
    "seen": "2026-12-16"
+  },
+  "asus rog strix xg27acdms 27 inch 2k qhd 280hz qd oled panel 99% srgb 0.03ms nvidia gsync gaming monitor": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": null,
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-12-16"
   }
  },
  "posts": {
@@ -2686,5 +2694,5 @@
   }
  },
  "day": "2026-12-16",
- "calls": 0
+ "calls": 1
 }
