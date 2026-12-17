@@ -544,15 +544,15 @@
   ]
  },
  "pd16mhpigsk": {
-  "t": "2026-12-17T07:06:06.988Z",
-  "listPrice": 106990,
+  "t": "2026-12-17T10:50:46.546Z",
+  "listPrice": 125000,
   "name": "ASUS ROG Strix XG32UCWG 32 inch Ultra HD 4K OLED Monitor",
   "url": "https://www.smartprix.com/monitors/asus-rog-strix-xg32ucwg-32-inch-ultra-hd-ppd16mhpigsk",
-  "drop": 0.20193303,
+  "drop": -16.597424,
   "rows": [
    {
     "store": "Flipkart",
-    "price": 106990,
+    "price": 125000,
     "stock": "IN_STOCK",
     "cond": "new",
     "offers": []
