@@ -2703,6 +2703,14 @@
    "cond": "new",
    "size": 32,
    "seen": "2026-12-17"
+  },
+  "lg 39gx900a smartchoice 99cm (39 inch) ultragear oled (3440x1440) curved gaming monitor, 240hz, 0.03ms(gtg), nvidia g-sync, amd freesync premium pro, hdmi x 2, dp, usb-c, tilt/height/swivel adjustable [sold by clicktech retail private ltd]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "39GX9:00A",
+   "cond": "new",
+   "size": 39,
+   "seen": "2026-12-17"
   }
  },
  "posts": {
@@ -2750,5 +2758,5 @@
   }
  },
  "day": "2026-12-17",
- "calls": 8
+ "calls": 9
 }
