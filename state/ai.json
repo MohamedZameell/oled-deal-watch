@@ -2679,6 +2679,14 @@
    "cond": "renewed",
    "size": 27,
    "seen": "2026-12-17"
+  },
+  "68.5 cm (27) odyssey oled g6 g60sf qhd 500hz gaming monitor ls27fg602sw (repackaged) [corporate/business]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "LS27FG602SW",
+   "cond": "renewed",
+   "size": 27,
+   "seen": "2026-12-17"
   }
  },
  "posts": {
@@ -2726,5 +2734,5 @@
   }
  },
  "day": "2026-12-17",
- "calls": 5
+ "calls": 6
 }
