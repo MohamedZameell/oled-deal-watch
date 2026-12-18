@@ -1,13 +1,13 @@
 {
  "Amazon.in": 0,
- "Flipkart": 0,
- "Vedant Computers": 0,
+ "Flipkart": 1,
+ "Vedant Computers": 1,
  "Elitehubs": 0,
- "PrimeABGB": 0,
- "PCStudio": 4371,
+ "PrimeABGB": 1,
+ "PCStudio": 4372,
  "Samsung India": 0,
  "Lenovo India": 0,
- "LG India": 1103,
+ "LG India": 1104,
  "Reddit": 2033,
  "DesiDime": 0,
  "Price History Deals": 0,
@@ -17,6 +17,6 @@
  "Smartprix Deals": 0,
  "TPS Technologies": 0,
  "MD Computers": 0,
- "Smartprix": 0,
+ "Smartprix": 1,
  "BuyHatke": 0
 }
