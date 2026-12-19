@@ -2727,6 +2727,14 @@
    "cond": "new",
    "size": 39,
    "seen": "2026-12-19"
+  },
+  "samsung odyssey oled g8 g80sh 32 inch 4k uhd 240hz oled gaming monitor | ls32hg800swxxl": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "LS32HG800SWXXL",
+   "cond": "new",
+   "size": 32,
+   "seen": "2026-12-19"
   }
  },
  "posts": {
@@ -2774,5 +2782,5 @@
   }
  },
  "day": "2026-12-19",
- "calls": 1
+ "calls": 2
 }
