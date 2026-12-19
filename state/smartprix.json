@@ -176,15 +176,15 @@
   "rows": []
  },
  "pd1btl9e4wn": {
-  "t": "2026-12-19T15:36:01.297Z",
+  "t": "2026-12-19T22:05:47.989Z",
   "listPrice": 76119,
   "name": "Asus ROG Swift PG27AQDM 27 inch Quad HD Gaming Monitor",
   "url": "https://www.smartprix.com/monitors/asus-rog-swift-pg27aqdm-27-inch-quad-hd-gaming-ppd1btl9e4wn",
-  "drop": 5.8752923,
+  "drop": 6.8772435,
   "rows": [
    {
     "store": "Amazon",
-    "price": 76938,
+    "price": 76119,
     "stock": "UNKNOWN",
     "cond": "new",
     "offers": []
@@ -645,15 +645,15 @@
   ]
  },
  "pd1gq16nomb": {
-  "t": "2026-12-19T15:36:01.689Z",
+  "t": "2026-12-19T22:05:48.362Z",
   "listPrice": 98058,
   "name": "Lenovo Legion Pro 34WD-10 34 inch WQHD OLED Monitor",
   "url": "https://www.smartprix.com/monitors/lenovo-34wd-10-34-inch-wqhd-curved-oled-monitor-ppd1gq16nomb",
-  "drop": -7.132067,
+  "drop": 5.676207,
   "rows": [
    {
     "store": "Amazon",
-    "price": 111178,
+    "price": 98058,
     "stock": "UNKNOWN",
     "cond": "new",
     "offers": []
