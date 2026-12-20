@@ -136,8 +136,8 @@
   "t": "2026-12-01T03:50:39.248Z"
  },
  "bhid|63~B0GL83RWPV": {
-  "price": 43372,
-  "t": "2026-12-17T11:55:21.344Z"
+  "price": 40383,
+  "t": "2026-12-20T18:00:31.514Z"
  },
  "bhid|63~B0GMQCNYZ1": {
   "price": 119999,
@@ -155,6 +155,14 @@
    "where": "Amazon",
    "url": "https://www.amazon.in/dp/B0FF9G83LK",
    "t": "2026-12-20T13:20:34.621Z"
+  },
+  {
+   "title": "ViewSonic XG2738-2K-OLED 27-inch QHD QD-OLED Gaming Monitor | 240Hz Refresh Rate | 0.03ms GTG | HDR10 | Ergonomic Adjustable Stand| AMD FreeSync | NVIDIA G-SYNC Compatible | HDMI",
+   "price": 40383,
+   "why": "new all-time low (was ₹42,380)",
+   "where": "Amazon",
+   "url": "https://www.amazon.in/dp/B0GL83RWPV",
+   "t": "2026-12-20T18:00:31.514Z"
   }
  ],
  "AW2726DM|amazon": {
@@ -198,8 +206,8 @@
   "t": "2026-11-06T14:25:16.600Z"
  },
  "XG2738|amazon": {
-  "price": 42380,
-  "t": "2026-12-06T17:40:41.562Z"
+  "price": 40383,
+  "t": "2026-12-20T18:00:31.514Z"
  },
  "32GS95UV|amazon": {
   "price": 95110,
