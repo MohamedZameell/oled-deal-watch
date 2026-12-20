@@ -8,16 +8,23 @@
   "rows": []
  },
  "pd1lvg3mewi": {
-  "t": "2026-12-20T15:50:42.095Z",
+  "t": "2026-12-20T22:35:47.797Z",
   "listPrice": 36499,
   "name": "Samsung Odyssey G5 LS27FG502SW 27 inch Quad HD QD-OLED Monitor",
   "url": "https://www.smartprix.com/monitors/samsung-odyssey-g5-ls27fg502sw-27-inch-quad-ppd1lvg3mewi",
-  "drop": -0.11909534,
+  "drop": 3.665219,
   "rows": [
+   {
+    "store": "Flipkart",
+    "price": 36499,
+    "stock": "IN_STOCK",
+    "cond": "new",
+    "offers": []
+   },
    {
     "store": "Amazon",
     "price": 37999,
-    "stock": "UNKNOWN",
+    "stock": "OUT_OF_STOCK",
     "cond": "new",
     "offers": []
    }
@@ -292,7 +299,7 @@
   "rows": []
  },
  "pd1f4wpvpif": {
-  "t": "2026-12-20T15:35:55.522Z",
+  "t": "2026-12-20T22:35:48.239Z",
   "listPrice": 79999,
   "name": "LG UltraGear 27GR95QE-B 27 inch OLED Gaming Monitor",
   "url": "https://www.smartprix.com/monitors/lg-ultragear-27gr95qe-b-27-inch-oled-gaming-ppd1f4wpvpif",
