@@ -2735,6 +2735,22 @@
    "cond": "new",
    "size": 32,
    "seen": "2026-12-20"
+  },
+  "samsung 27\" odyssey qd-oled g5 gaming monitor qhd 180 hz -ls27fg502swxxl": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": null,
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-12-20"
+  },
+  "samsung 27\" odyssey qd-oled g5 gaming monitor (smartchoice) |qhd 2560 x 1440|180 hz|0.03ms|pantone-validated|g-sync|free sync|glarefree|ports-dp,hdmi, [sold by clicktech retail private ltd]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": null,
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-12-20"
   }
  },
  "posts": {
@@ -2782,5 +2798,5 @@
   }
  },
  "day": "2026-12-20",
- "calls": 0
+ "calls": 1
 }
