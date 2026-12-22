@@ -2751,6 +2751,14 @@
    "cond": "new",
    "size": 27,
    "seen": "2026-12-22"
+  },
+  "68.5 cm (27) odyssey oled g6 g61sh qhd 240hz gaming monitor ls27hg612sw (repackaged) [corporate/student]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "G61SH",
+   "cond": "renewed",
+   "size": 27,
+   "seen": "2026-12-22"
   }
  },
  "posts": {
@@ -2798,5 +2806,5 @@
   }
  },
  "day": "2026-12-22",
- "calls": 0
+ "calls": 1
 }
