@@ -1,5 +1,5 @@
 {
- "t": "2026-12-23T11:51:55.017Z",
+ "t": "2026-12-23T12:07:06.643Z",
  "items": [
   {
    "key": "AW2726DM",
@@ -150,6 +150,16 @@
    "risky": false,
    "title": "Samsung 32\" (80cm) Odyssey OLED G8 Gaming Monitor, 4K UHD, 240 Hz, 0.03ms, Type-C 98W Charging, Glare Free, HDR10+ Gaming, FreeSync Premium Pro, DP, HDMI, Ergonomic Stand (LS32HG800SWXXL, Silver) [New · PC Parts and Solutions]",
    "url": "https://www.amazon.in/dp/B0H1CNLNZ5?aod=1&offer=0"
+  },
+  {
+   "key": "AW2725DF",
+   "generic": false,
+   "source": "Amazon.in · other sellers",
+   "retailer": "amazoninothersellers",
+   "price": 110779,
+   "risky": false,
+   "title": "Alienware 27 AW2725DF, QHD (2560 x 1440), QD-OLED, 360Hz Gaming Monitor [New · STS Shop]",
+   "url": "https://www.amazon.in/dp/B0CZSGWLD5?aod=1&offer=0"
   },
   {
    "key": "AG276QZD2",
@@ -924,7 +934,7 @@
   {
    "key": "AW2726DM",
    "generic": false,
-   "source": "Flipkart",
+   "source": "BuyHatke · Flipkart",
    "retailer": "flipkart",
    "price": 40549,
    "risky": false,
@@ -1162,16 +1172,6 @@
    "url": "https://www.flipkart.com/msi-80-01-cm-32-inch-full-hd-ips-panel-gaming-monitor-mag321up-qd-oled/p/itmdd192bb24245b"
   },
   {
-   "key": "27GS95QE",
-   "generic": false,
-   "source": "Amazon (direct)",
-   "retailer": "amazon",
-   "price": 79999,
-   "risky": false,
-   "title": "LG 27 inch Ultragear OLED QHD Gaming Monitor(2560 x 1440) 240Hz, 0.03ms, G-Sync Compatible, AMD FreeSync™, 1.5M:1 Contrast Ratio, HDR True Black 400, virtually Borderless,Height, Pivot,Tilt,27GS95QE",
-   "url": "https://www.amazon.in/dp/B0D7HHPW2W"
-  },
-  {
    "key": "39GX900A",
    "generic": false,
    "source": "Amazon (direct)",
@@ -1182,14 +1182,14 @@
    "url": "https://www.amazon.in/dp/B0FG8TCG41"
   },
   {
-   "key": "AI LS32FM900SWXXL",
+   "key": "27GS95QE",
    "generic": false,
-   "source": "Flipkart",
-   "retailer": "flipkart",
-   "price": 109999,
+   "source": "Amazon (direct)",
+   "retailer": "amazon",
+   "price": 79999,
    "risky": false,
-   "title": "Samsung M9 Series 80.3 cm (32 inch) 4K Ultra HD LED Backlit OLED Panel with In-built Speaker, Camera 12MP, Wi-Fi, Bluetooth, Type-C, DP, USB, Vision AI Smart Monitor (LS32FM900SWXXL)",
-   "url": "https://www.flipkart.com/samsung-m9-series-80-3-cm-32-inch-4k-ultra-hd-led-backlit-oled-panel-in-built-speaker-camera-12mp-wi-fi-bluetooth-type-c-dp-usb-vision-ai-smart-monitor-ls32fm900swxxl/p/itm02497dd56fbd3"
+   "title": "LG 27 inch Ultragear OLED QHD Gaming Monitor(2560 x 1440) 240Hz, 0.03ms, G-Sync Compatible, AMD FreeSync™, 1.5M:1 Contrast Ratio, HDR True Black 400, virtually Borderless,Height, Pivot,Tilt,27GS95QE",
+   "url": "https://www.amazon.in/dp/B0D7HHPW2W"
   },
   {
    "key": "XG2738",
