@@ -2166,7 +2166,7 @@
    "model": "67C9UAC1IN",
    "cond": "new",
    "size": 34,
-   "seen": "2026-12-22"
+   "seen": "2026-12-23"
   },
   "68.5 cm (27) odyssey oled g6 g61sh qhd 240hz gaming monitor ls27hg612sw [student/business]": {
    "kind": "monitor",
@@ -2759,6 +2759,14 @@
    "cond": "renewed",
    "size": 27,
    "seen": "2026-12-22"
+  },
+  "samsung 32\" (80cm) odyssey oled g8 gaming monitor, 4k uhd, 240 hz, 0.03ms, type-c 98w charging, glare free, hdr10+ gaming, freesync premium pro, dp, hdmi, ergonomic stand (ls32hg800swxxl, silver) [new · pc parts and solutions] [sold by clicktech retail private ltd]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "LS32HG800SWXXL",
+   "cond": "new",
+   "size": 32,
+   "seen": "2026-12-23"
   }
  },
  "posts": {
@@ -2806,5 +2814,5 @@
   }
  },
  "day": "2026-12-23",
- "calls": 0
+ "calls": 1
 }
