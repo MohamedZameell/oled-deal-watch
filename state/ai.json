@@ -2783,6 +2783,14 @@
    "cond": "renewed",
    "size": 27,
    "seen": "2026-12-23"
+  },
+  "alienware aw2725df 27-inch qd-oled gaming monitor, qhd 2560x1440, 360 hz [new · sts shop] [sold by shopforbest]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "AW2725DF",
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-12-23"
   }
  },
  "posts": {
@@ -2830,5 +2838,5 @@
   }
  },
  "day": "2026-12-23",
- "calls": 2
+ "calls": 3
 }
