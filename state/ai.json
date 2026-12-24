@@ -238,7 +238,7 @@
    "model": "69D0GACBIN",
    "cond": "new",
    "size": 31.5,
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   "lg 27gx790a-b 27-inch ultragear oled gaming monitor qhd 1440p 480hz": {
    "kind": "monitor",
@@ -1166,7 +1166,7 @@
    "model": "PG27AQDM",
    "cond": "new",
    "size": 27,
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   "lg 27gx790a-b 27-inch ultragear oled gaming monitor qhd 1440p 480hz [new · amazeo my pride]": {
    "kind": "monitor",
@@ -2791,6 +2791,14 @@
    "cond": "new",
    "size": 27,
    "seen": "2026-12-24"
+  },
+  "alienware aw2725df 27-inch qd-oled gaming monitor, qhd 2560x1440, 360 hz [sold by shopforbest]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "AW2725DF",
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-12-24"
   }
  },
  "posts": {
@@ -2838,5 +2846,5 @@
   }
  },
  "day": "2026-12-24",
- "calls": 0
+ "calls": 1
 }
