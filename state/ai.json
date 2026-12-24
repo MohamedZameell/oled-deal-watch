@@ -2630,7 +2630,7 @@
    "model": "LS32HG800SWXXL",
    "cond": "new",
    "size": 32,
-   "seen": "2026-12-23"
+   "seen": "2026-12-24"
   },
   "lenovo legion pro 27ud-10 26.5 inch ultra hd 4k qd-oled monitor": {
    "kind": "monitor",
@@ -2799,6 +2799,14 @@
    "cond": "new",
    "size": 27,
    "seen": "2026-12-24"
+  },
+  "alienware aw2725d 27\" (68.58 cm) qd-oled gaming monitor with 280hz refresh rate, 0.03ms response, nvidia g-sync compatible, hdcp supported, interstell [new · clicktech retail private ltd]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "AW2725D",
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-12-24"
   }
  },
  "posts": {
@@ -2846,5 +2854,5 @@
   }
  },
  "day": "2026-12-24",
- "calls": 1
+ "calls": 2
 }
