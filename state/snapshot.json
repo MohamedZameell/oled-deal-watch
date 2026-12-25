@@ -1,6 +1,16 @@
 {
- "t": "2026-12-25T15:21:47.737Z",
+ "t": "2026-12-25T15:41:18.086Z",
  "items": [
+  {
+   "key": "XG27ACDMS",
+   "generic": false,
+   "source": "Amazon.in",
+   "retailer": "amazon",
+   "price": 66839,
+   "risky": false,
+   "title": "ASUS ROG Strix OLED XG27ACDMS Gaming Monitor ― 27-inch (26.5-inch viewable) 1440p QD-OLED Panel, 280 Hz, 0.03 ms, Custom heatsink, Neo Proximity Sensor, OLED Care Pro, G-SYNC® Compatible, 99% DCI-P3",
+   "url": "https://www.amazon.in/dp/B0FQV3222X"
+  },
   {
    "key": "AW2726DM",
    "generic": false,
@@ -10,6 +20,26 @@
    "risky": false,
    "title": "Alienware AW2726DM (Smartchoice) 26.5\" QD OLED Monitor|99% DCI-P3,0.03ms GTG,240Hz|AMD FreeSync Premium|HDMI*2,DP 1.4|Infinite Contrast, 200cd/m2(typical), 400cd/m2 (HDR peak, APL 10%) Brightness|Ergo",
    "url": "https://www.amazon.in/dp/B0GYG3VLMR"
+  },
+  {
+   "key": "MAG321UPX",
+   "generic": false,
+   "source": "Amazon.in",
+   "retailer": "amazon",
+   "price": 168000,
+   "risky": false,
+   "title": "MSI MAG 321UPX QD-OLED, 32\" 4K UHD Quantum Dot OLED Gaming Monitor, 3840 x 2160, 0.03ms, 240Hz, True Black HDR 400, 90W USB Type C, HDMI, DP Port",
+   "url": "https://www.amazon.in/dp/B0CWPWRFGX"
+  },
+  {
+   "key": "27G80SH",
+   "generic": false,
+   "source": "Amazon.in",
+   "retailer": "amazon",
+   "price": 82999,
+   "risky": false,
+   "title": "Samsung 27\" Odyssey OLED G8 Gaming Monitor, 4K UHD, 240 Hz, 0.03ms, Type-C 98W Charging, Glare Free, HDR10+ Gaming, FreeSync Premium Pro, DP, HDMI, Ergonomic Stand (LS27HG800SWXXL, Silver)",
+   "url": "https://www.amazon.in/dp/B0H41XJ8JF"
   },
   {
    "key": "27G61SH",
@@ -42,24 +72,14 @@
    "url": "https://www.amazon.in/dp/B0F99Y979X"
   },
   {
-   "key": "27G80SH",
+   "key": "27GX790A",
    "generic": false,
    "source": "Amazon.in",
    "retailer": "amazon",
-   "price": 82999,
+   "price": 81999,
    "risky": false,
-   "title": "Samsung 27\" Odyssey OLED G8 Gaming Monitor, 4K UHD, 240 Hz, 0.03ms, Type-C 98W Charging, Glare Free, HDR10+ Gaming, FreeSync Premium Pro, DP, HDMI, Ergonomic Stand (LS27HG800SWXXL, Silver)",
-   "url": "https://www.amazon.in/dp/B0H41XJ8JF"
-  },
-  {
-   "key": "XG27ACDMS",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 66839,
-   "risky": false,
-   "title": "ASUS ROG Strix OLED XG27ACDMS Gaming Monitor ― 27-inch (26.5-inch viewable) 1440p QD-OLED Panel, 280 Hz, 0.03 ms, Custom heatsink, Neo Proximity Sensor, OLED Care Pro, G-SYNC® Compatible, 99% DCI-P3",
-   "url": "https://www.amazon.in/dp/B0FQV3222X"
+   "title": "LG 27GX790A-B Smartchoice 27 inch Ultragear OLED Gaming Monitor QHD 1440p 480Hz, 0.03ms, DisplayPort 2.1, True Black 400, NVIDIA G-Sync, AMD FreeSync Premium Pro, USB, Tilt/Height/Swivel/Pivot Stand",
+   "url": "https://www.amazon.in/dp/B0FJFT8FM1"
   },
   {
    "key": "AI 68CEGACBIN",
@@ -72,16 +92,6 @@
    "url": "https://www.amazon.in/dp/B0HFN6Y3RH"
   },
   {
-   "key": "27GX790A",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 81999,
-   "risky": false,
-   "title": "LG 27GX790A-B Smartchoice 27 inch Ultragear OLED Gaming Monitor QHD 1440p 480Hz, 0.03ms, DisplayPort 2.1, True Black 400, NVIDIA G-Sync, AMD FreeSync Premium Pro, USB, Tilt/Height/Swivel/Pivot Stand",
-   "url": "https://www.amazon.in/dp/B0FJFT8FM1"
-  },
-  {
    "key": "AW3225QF",
    "generic": false,
    "source": "Amazon.in",
@@ -90,16 +100,6 @@
    "risky": false,
    "title": "Alienware-AW3225QF 80.01cm (32\") 4K QD-OLED Gaming Monitor, Screen Coating: Anti-Reflection, Color Support: 1.07 Billion, Response Time: 0.03ms(typical), Ports: 1x DP1.4, 2x HDMI 2.1, 5x USB 3.2 Gen 1",
    "url": "https://www.amazon.in/dp/B0CVQGSRZ9"
-  },
-  {
-   "key": "MAG321UPX",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 168000,
-   "risky": false,
-   "title": "MSI MAG 321UPX QD-OLED, 32\" 4K UHD Quantum Dot OLED Gaming Monitor, 3840 x 2160, 0.03ms, 240Hz, True Black HDR 400, 90W USB Type C, HDMI, DP Port",
-   "url": "https://www.amazon.in/dp/B0CWPWRFGX"
   },
   {
    "key": "AW2725D",
@@ -1312,16 +1312,6 @@
    "url": "https://www.amazon.in/dp/B0FG8TCG41"
   },
   {
-   "key": "32G80SH",
-   "generic": false,
-   "source": "Amazon (direct)",
-   "retailer": "amazon",
-   "price": 134999,
-   "risky": false,
-   "title": "Samsung 32\" (80cm) Odyssey OLED G8 Gaming Monitor, 4K UHD, 240 Hz, 0.03ms, Type-C 98W Charging, Glare Free, HDR10+ Gaming, FreeSync Premium Pro, DP, HDMI, Ergonomic Stand (LS32HG800SWXXL, Silver) [New · PC Parts and Solutions] [sold by PC Parts and Solutions]",
-   "url": "https://www.amazon.in/dp/B0H1CNLNZ5"
-  },
-  {
    "key": "27GS95QE",
    "generic": false,
    "source": "Amazon (direct)",
@@ -1340,6 +1330,16 @@
    "risky": false,
    "title": "Lenovo Legion Pro 32UD-10 31.5\" 4K UHD (3840x2160) OLED Gaming Monitor, 240Hz, 0.03ms, DisplayHDR True Black 400, FreeSync Premium Pro, 99% DCI-P3, USB-C PD, HDMI 2.1, 69D0GACBIN",
    "url": "https://www.amazon.in/dp/B0HFNBWVHV"
+  },
+  {
+   "key": "32G80SH",
+   "generic": false,
+   "source": "Amazon (direct)",
+   "retailer": "amazon",
+   "price": 134999,
+   "risky": false,
+   "title": "Samsung 32\" (80cm) Odyssey OLED G8 Gaming Monitor, 4K UHD, 240 Hz, 0.03ms, Type-C 98W Charging, Glare Free, HDR10+ Gaming, FreeSync Premium Pro, DP, HDMI, Ergonomic Stand (LS32HG800SWXXL, Silver) [New · PC Parts and Solutions] [sold by PC Parts and Solutions]",
+   "url": "https://www.amazon.in/dp/B0H1CNLNZ5"
   },
   {
    "key": "AI LS32FM900SWXXL",
