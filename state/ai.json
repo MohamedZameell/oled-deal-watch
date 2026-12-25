@@ -2831,6 +2831,14 @@
    "cond": "new",
    "size": 27,
    "seen": "2026-12-25"
+  },
+  "samsung 27\" odyssey qd-oled g5 gaming monitor qhd 180 hz -ls27fg502swxxl [sold by ecomputerstore]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": null,
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-12-25"
   }
  },
  "posts": {
@@ -2878,5 +2886,5 @@
   }
  },
  "day": "2026-12-25",
- "calls": 2
+ "calls": 3
 }
