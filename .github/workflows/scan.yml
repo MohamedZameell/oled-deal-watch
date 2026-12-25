@@ -145,13 +145,15 @@ jobs:
       - uses: actions/download-artifact@v5
         with:
           pattern: part-*
-          path: dl
-          merge-multiple: true
+          path: dl   # one folder per part (dl/part-<name>/): merging them wrote the 3 copies of buyhatke.json into one file at once
       - name: Collect the parts
         run: |
           mkdir -p parts
-          cp dl/parts/*.json parts/ 2>/dev/null || true
-          for f in smartprix.json buyhatke.json; do [ -f "dl/state/$f" ] && cp "dl/state/$f" state/; done
+          cp dl/part-*/parts/*.json parts/ 2>/dev/null || true
+          # each cache comes only from the part that updates it, and only if it is readable JSON (else the committed copy stays)
+          for f in part-web/state/smartprix.json part-shops/state/buyhatke.json; do
+            if node -e 'JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"))' "dl/$f" 2>/dev/null; then cp "dl/$f" state/; else echo "::warning::$f missing or unreadable, keeping the saved copy"; fi
+          done
           ls -la parts
       - name: Compare, AI, alerts and email
         env:

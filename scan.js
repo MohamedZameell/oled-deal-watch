@@ -23,7 +23,7 @@ const cfg = JSON.parse(fs.readFileSync(process.env.CONFIG || 'config.json', 'utf
 const R = cfg.region;
 const STATE = process.env.STATE_DIR || 'state';
 fs.mkdirSync(STATE, { recursive: true });
-const readJsonAt = (p, d) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return d; } };
+const readJsonAt = (p, d) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch (e) { if (e.code !== 'ENOENT') console.log(`::warning::${p} is unreadable, starting it empty:`, String(e.message).slice(0, 80)); return d; } };
 const readJson = (f, d) => readJsonAt(`${STATE}/${f}`, d);
 const writeJson = (f, v) => { if (!DRY) fs.writeFileSync(`${STATE}/${f}`, JSON.stringify(v, null, 1)); };
 const HOUR = 3600e3; const DAY = 24 * HOUR;
