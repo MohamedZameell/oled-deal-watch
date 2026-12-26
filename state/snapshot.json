@@ -1,5 +1,5 @@
 {
- "t": "2026-12-26T04:21:54.969Z",
+ "t": "2026-12-26T04:36:20.786Z",
  "items": [
   {
    "key": "AW2726DM",
@@ -22,16 +22,6 @@
    "url": "https://www.amazon.in/dp/B0FHB4KWBF"
   },
   {
-   "key": "27G80SH",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 82999,
-   "risky": false,
-   "title": "Samsung 27\" Odyssey OLED G8 Gaming Monitor, 4K UHD, 240 Hz, 0.03ms, Type-C 98W Charging, Glare Free, HDR10+ Gaming, FreeSync Premium Pro, DP, HDMI, Ergonomic Stand (LS27HG800SWXXL, Silver)",
-   "url": "https://www.amazon.in/dp/B0H41XJ8JF"
-  },
-  {
    "key": "49G93SD",
    "generic": false,
    "source": "Amazon.in",
@@ -42,14 +32,14 @@
    "url": "https://www.amazon.in/dp/B0F99Y979X"
   },
   {
-   "key": "27GX790A",
+   "key": "27G80SH",
    "generic": false,
    "source": "Amazon.in",
    "retailer": "amazon",
-   "price": 77604,
+   "price": 82999,
    "risky": false,
-   "title": "LG 27GX790A-B Smartchoice 27 inch Ultragear OLED Gaming Monitor QHD 1440p 480Hz, 0.03ms, DisplayPort 2.1, True Black 400, NVIDIA G-Sync, AMD FreeSync Premium Pro, USB, Tilt/Height/Swivel/Pivot Stand",
-   "url": "https://www.amazon.in/dp/B0FJFT8FM1"
+   "title": "Samsung 27\" Odyssey OLED G8 Gaming Monitor, 4K UHD, 240 Hz, 0.03ms, Type-C 98W Charging, Glare Free, HDR10+ Gaming, FreeSync Premium Pro, DP, HDMI, Ergonomic Stand (LS27HG800SWXXL, Silver)",
+   "url": "https://www.amazon.in/dp/B0H41XJ8JF"
   },
   {
    "key": "XG27ACDMS",
@@ -62,16 +52,6 @@
    "url": "https://www.amazon.in/dp/B0FQV3222X"
   },
   {
-   "key": "AW3225QF",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 112000,
-   "risky": false,
-   "title": "Alienware-AW3225QF 80.01cm (32\") 4K QD-OLED Gaming Monitor, Screen Coating: Anti-Reflection, Color Support: 1.07 Billion, Response Time: 0.03ms(typical), Ports: 1x DP1.4, 2x HDMI 2.1, 5x USB 3.2 Gen 1",
-   "url": "https://www.amazon.in/dp/B0CVQGSRZ9"
-  },
-  {
    "key": "AI 69D0GACBIN",
    "generic": false,
    "source": "Amazon.in",
@@ -80,16 +60,6 @@
    "risky": false,
    "title": "Lenovo Legion Pro 32UD-10 31.5\" 4K UHD (3840x2160) OLED Gaming Monitor, 240Hz, 0.03ms, DisplayHDR True Black 400, FreeSync Premium Pro, 99% DCI-P3, USB-C PD, HDMI 2.1, 69D0GACBIN",
    "url": "https://www.amazon.in/dp/B0HFNBWVHV"
-  },
-  {
-   "key": "39GX900A",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 99500,
-   "risky": false,
-   "title": "LG Ultragear 39GX900A-B, 39\" 240 Hz OLED Gaming Monitor- UWQHD (3440X1440)",
-   "url": "https://www.amazon.in/dp/B0FG8TCG41"
   },
   {
    "key": "MPG341CQPX",
@@ -112,14 +82,14 @@
    "url": "https://www.amazon.in/dp/B0HFN6Y3RH"
   },
   {
-   "key": "PG27AQDM",
-   "generic": false,
+   "key": "~SAMSUNG 27\" QHD 240Hz",
+   "generic": true,
    "source": "Amazon.in",
    "retailer": "amazon",
-   "price": 72027,
+   "price": 50930,
    "risky": false,
-   "title": "ASUS ROG Swift 27”1440P OLED DSC Gaming Monitor (PG27AQDM) - QHD (2560x1440), 240Hz, 0.03ms, G-SYNC Compatible, Anti-Glare Micro-Texture Coating, 99% DCI-P3, True 10-bit, DisplayPort,Black",
-   "url": "https://www.amazon.in/dp/B0C32SVFDQ"
+   "title": "Samsung 27\" Odyssey QD-OLED G6 Gaming Monitor(Smartchoice) | QHD 2560 x 1440| 240 Hz| 0.03ms | Ergonomic Stand | Pantone Validated| Glarefree | TrueBright 300| G-Sync + Logitech C920 HD Pro Webcam",
+   "url": "https://www.amazon.in/dp/B0HDSDG9RL"
   },
   {
    "key": "27GS95QE",
@@ -132,14 +102,14 @@
    "url": "https://www.amazon.in/dp/B0D7HHPW2W"
   },
   {
-   "key": "MAG321UPX",
+   "key": "39GX900A",
    "generic": false,
    "source": "Amazon.in",
    "retailer": "amazon",
-   "price": 168000,
+   "price": 99500,
    "risky": false,
-   "title": "MSI MAG 321UPX QD-OLED, 32\" 4K UHD Quantum Dot OLED Gaming Monitor, 3840 x 2160, 0.03ms, 240Hz, True Black HDR 400, 90W USB Type C, HDMI, DP Port",
-   "url": "https://www.amazon.in/dp/B0CWPWRFGX"
+   "title": "LG Ultragear 39GX900A-B, 39\" 240 Hz OLED Gaming Monitor- UWQHD (3440X1440)",
+   "url": "https://www.amazon.in/dp/B0FG8TCG41"
   },
   {
    "key": "AG276QZD2",
@@ -1332,14 +1302,24 @@
    "url": "https://www.flipkart.com/samsung-odyssey-g9-124-46-cm-49-inch-curved-dqhd-led-backlit-oled-panel-hdr10-quantum-dot-1800r-curvature-amd-free-sync-compatible-height-adjustable-stand-gaming-monitor-ls49dg930swxxl/p/itm8c0efde93177a"
   },
   {
-   "key": "32G80SH",
+   "key": "27GX790A",
    "generic": false,
    "source": "Amazon (direct)",
    "retailer": "amazon",
-   "price": 134999,
+   "price": 77604,
    "risky": false,
-   "title": "Samsung 32\" (80cm) Odyssey OLED G8 Gaming Monitor, 4K UHD, 240 Hz, 0.03ms, Type-C 98W Charging, Glare Free, HDR10+ Gaming, FreeSync Premium Pro, DP, HDMI, Ergonomic Stand (LS32HG800SWXXL, Silver) [New · PC Parts and Solutions] [sold by PC Parts and Solutions]",
-   "url": "https://www.amazon.in/dp/B0H1CNLNZ5"
+   "title": "LG 27GX790A-B Smartchoice 27 inch Ultragear OLED Gaming Monitor QHD 1440p 480Hz, 0.03ms, DisplayPort 2.1, True Black 400, NVIDIA G-Sync, AMD FreeSync Premium Pro, USB, Tilt/Height/Swivel/Pivot Stand",
+   "url": "https://www.amazon.in/dp/B0FJFT8FM1"
+  },
+  {
+   "key": "AW3225QF",
+   "generic": false,
+   "source": "Amazon (direct)",
+   "retailer": "amazon",
+   "price": 112000,
+   "risky": false,
+   "title": "Alienware-AW3225QF 80.01cm (32\") 4K QD-OLED Gaming Monitor, Screen Coating: Anti-Reflection, Color Support: 1.07 Billion, Response Time: 0.03ms(typical), Ports: 1x DP1.4, 2x HDMI 2.1, 5x USB 3.2 Gen 1",
+   "url": "https://www.amazon.in/dp/B0CVQGSRZ9"
   },
   {
    "key": "27G50SF",
@@ -1352,14 +1332,24 @@
    "url": "https://www.amazon.in/dp/B0G12R9WG3"
   },
   {
-   "key": "EX271UZ",
+   "key": "32G80SH",
    "generic": false,
    "source": "Amazon (direct)",
    "retailer": "amazon",
-   "price": 91998,
+   "price": 134999,
    "risky": false,
-   "title": "BenQ MOBIUZ EX271UZ (Smartchoice) 27” 4K UHD 4th Gen QD-OLED 240Hz Gaming Monitor| 0.03ms GtG|HDMI 2.0, DP 1.4|USB-C(90W)|99% DCI-P3|AMD FreeSync Premium Pro|KVM|Height,Swivel, Tilt Adjustable(White)",
-   "url": "https://www.amazon.in/dp/B0G1BRCP3V"
+   "title": "Samsung 32\" (80cm) Odyssey OLED G8 Gaming Monitor, 4K UHD, 240 Hz, 0.03ms, Type-C 98W Charging, Glare Free, HDR10+ Gaming, FreeSync Premium Pro, DP, HDMI, Ergonomic Stand (LS32HG800SWXXL, Silver) [New · PC Parts and Solutions] [sold by PC Parts and Solutions]",
+   "url": "https://www.amazon.in/dp/B0H1CNLNZ5"
+  },
+  {
+   "key": "MAG321UPX",
+   "generic": false,
+   "source": "Amazon (direct)",
+   "retailer": "amazon",
+   "price": 168000,
+   "risky": false,
+   "title": "MSI MAG 321UPX QD-OLED, 32\" 4K UHD Quantum Dot OLED Gaming Monitor, 3840 x 2160, 0.03ms, 240Hz, True Black HDR 400, 90W USB Type C, HDMI, DP Port",
+   "url": "https://www.amazon.in/dp/B0CWPWRFGX"
   },
   {
    "key": "CO49DQ",
@@ -1370,6 +1360,16 @@
    "risky": false,
    "title": "GIGABYTE AORUS CO49DQ 49\" OLED (Curve), 5120 x 1440 (DQHD), 144Hz, 0.03 ms (GTG), FreeSync Premium Pro, 1000 nits (Typ, HDR APL 3%), HDR True Black 400",
    "url": "https://www.amazon.in/dp/B0D7HPVQYW"
+  },
+  {
+   "key": "EX271UZ",
+   "generic": false,
+   "source": "Amazon (direct)",
+   "retailer": "amazon",
+   "price": 91998,
+   "risky": false,
+   "title": "BenQ MOBIUZ EX271UZ (Smartchoice) 27” 4K UHD 4th Gen QD-OLED 240Hz Gaming Monitor| 0.03ms GtG|HDMI 2.0, DP 1.4|USB-C(90W)|99% DCI-P3|AMD FreeSync Premium Pro|KVM|Height,Swivel, Tilt Adjustable(White)",
+   "url": "https://www.amazon.in/dp/B0G1BRCP3V"
   },
   {
    "key": "AI LS32FM900SWXXL",
@@ -1400,6 +1400,16 @@
    "risky": false,
    "title": "ViewSonic XG2738-2K-OLED 27 inch Quad HD Gaming Monitor",
    "url": "https://www.smartprix.com/monitors/viewsonic-xg2738-2k-oled-27-inch-quad-hd-ppd1mv20omxg"
+  },
+  {
+   "key": "PG27AQDM",
+   "generic": false,
+   "source": "Smartprix · Amazon",
+   "retailer": "amazon",
+   "price": 76119,
+   "risky": false,
+   "title": "Asus ROG Swift PG27AQDM 27 inch Quad HD Gaming Monitor",
+   "url": "https://www.smartprix.com/monitors/asus-rog-swift-pg27aqdm-27-inch-quad-hd-gaming-ppd1btl9e4wn"
   },
   {
    "key": "49G93SC",
