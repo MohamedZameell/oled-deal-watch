@@ -2839,6 +2839,14 @@
    "cond": "new",
    "size": 27,
    "seen": "2026-12-25"
+  },
+  "asus rog strix xg27aqdmes 27 inch qhd qd-oled 240hz hdr10 monitor": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": null,
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-12-26"
   }
  },
  "posts": {
@@ -2886,5 +2894,5 @@
   }
  },
  "day": "2026-12-26",
- "calls": 0
+ "calls": 1
 }
