@@ -176,7 +176,7 @@
   "rows": []
  },
  "pd1btl9e4wn": {
-  "t": "2026-12-26T05:20:44.569Z",
+  "t": "2026-12-26T12:20:52.006Z",
   "listPrice": 76119,
   "name": "Asus ROG Swift PG27AQDM 27 inch Quad HD Gaming Monitor",
   "url": "https://www.smartprix.com/monitors/asus-rog-swift-pg27aqdm-27-inch-quad-hd-gaming-ppd1btl9e4wn",
@@ -292,7 +292,7 @@
   "rows": []
  },
  "pd1f4wpvpif": {
-  "t": "2026-12-26T05:20:44.974Z",
+  "t": "2026-12-26T12:20:52.388Z",
   "listPrice": 79999,
   "name": "LG UltraGear 27GR95QE-B 27 inch OLED Gaming Monitor",
   "url": "https://www.smartprix.com/monitors/lg-ultragear-27gr95qe-b-27-inch-oled-gaming-ppd1f4wpvpif",
@@ -576,15 +576,15 @@
   ]
  },
  "pd1vkoty4nf": {
-  "t": "2026-12-26T05:35:59.587Z",
-  "listPrice": 121099,
+  "t": "2026-12-26T12:20:52.779Z",
+  "listPrice": 108989,
   "name": "LG 39GS95QE 39 inch Ultra HD 4K Gaming Monitor",
   "url": "https://www.smartprix.com/monitors/lg-39gs95qe-39-inch-ultra-hd-4k-gaming-monitor-ppd1vkoty4nf",
-  "drop": -2.717338,
+  "drop": 7.690857,
   "rows": [
    {
     "store": "Flipkart",
-    "price": 121099,
+    "price": 108989,
     "stock": "IN_STOCK",
     "cond": "new",
     "offers": []
