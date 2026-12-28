@@ -2855,6 +2855,22 @@
    "cond": "new",
    "size": 27,
    "seen": "2026-12-28"
+  },
+  "alienware aw3926qw 39 inch 5k2k curved oled gaming monitor 165hz with displayhdr true black 500": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": null,
+   "cond": "new",
+   "size": 39,
+   "seen": "2026-12-28"
+  },
+  "dell alienware aw3426dw 34 inch wqhd 280hz curved qd-oled gaming monitor": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "AW3426DW",
+   "cond": "new",
+   "size": 34,
+   "seen": "2026-12-28"
   }
  },
  "posts": {
@@ -2902,5 +2918,5 @@
   }
  },
  "day": "2026-12-28",
- "calls": 1
+ "calls": 2
 }
