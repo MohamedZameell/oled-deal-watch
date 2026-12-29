@@ -1,5 +1,5 @@
 {
- "t": "2026-12-29T10:10:15.819Z",
+ "t": "2026-12-29T10:23:52.906Z",
  "items": [
   {
    "key": "AW2726DM",
@@ -62,16 +62,6 @@
    "url": "https://www.amazon.in/dp/B0HFNBWVHV"
   },
   {
-   "key": "AI 68CEGACBIN",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 74879,
-   "risky": false,
-   "title": "Lenovo Legion Pro 27UD-10 26.5\" 4K UHD (3840x2160) OLED Gaming Monitor, 240Hz, 0.03ms, DisplayHDR True Black 400, FreeSync Premium Pro, 99% DCI-P3, USB-C PD, HDMI 2.1, 68CEGACBIN",
-   "url": "https://www.amazon.in/dp/B0HFN6Y3RH"
-  },
-  {
    "key": "27GX790A",
    "generic": false,
    "source": "Amazon.in",
@@ -92,14 +82,24 @@
    "url": "https://www.amazon.in/dp/B0FG8TCG41"
   },
   {
-   "key": "32G80SH",
+   "key": "AI 68CEGACBIN",
    "generic": false,
    "source": "Amazon.in",
    "retailer": "amazon",
-   "price": 93999,
+   "price": 74879,
    "risky": false,
-   "title": "Samsung 32\" (80cm) Odyssey OLED G8 Gaming Monitor, 4K UHD, 240 Hz, 0.03ms, Type-C 98W Charging, Glare Free, HDR10+ Gaming, FreeSync Premium Pro, DP, HDMI, Ergonomic Stand (LS32HG800SWXXL, Silver)",
-   "url": "https://www.amazon.in/dp/B0H1CNLNZ5"
+   "title": "Lenovo Legion Pro 27UD-10 26.5\" 4K UHD (3840x2160) OLED Gaming Monitor, 240Hz, 0.03ms, DisplayHDR True Black 400, FreeSync Premium Pro, 99% DCI-P3, USB-C PD, HDMI 2.1, 68CEGACBIN",
+   "url": "https://www.amazon.in/dp/B0HFN6Y3RH"
+  },
+  {
+   "key": "PG27AQDM",
+   "generic": false,
+   "source": "Amazon.in",
+   "retailer": "amazon",
+   "price": 72027,
+   "risky": false,
+   "title": "ASUS ROG Swift 27”1440P OLED DSC Gaming Monitor (PG27AQDM) - QHD (2560x1440), 240Hz, 0.03ms, G-SYNC Compatible, Anti-Glare Micro-Texture Coating, 99% DCI-P3, True 10-bit, DisplayPort,Black",
+   "url": "https://www.amazon.in/dp/B0C32SVFDQ"
   },
   {
    "key": "AW3225QF",
@@ -120,26 +120,6 @@
    "risky": false,
    "title": "MSI MAG 321UPX QD-OLED, 32\" 4K UHD Quantum Dot OLED Gaming Monitor, 3840 x 2160, 0.03ms, 240Hz, True Black HDR 400, 90W USB Type C, HDMI, DP Port",
    "url": "https://www.amazon.in/dp/B0CWPWRFGX"
-  },
-  {
-   "key": "32G80SH",
-   "generic": false,
-   "source": "Amazon.in · other sellers",
-   "retailer": "amazoninothersellers",
-   "price": 134999,
-   "risky": false,
-   "title": "Samsung 32\" (80cm) Odyssey OLED G8 Gaming Monitor, 4K UHD, 240 Hz, 0.03ms, Type-C 98W Charging, Glare Free, HDR10+ Gaming, FreeSync Premium Pro, DP, HDMI, Ergonomic Stand (LS32HG800SWXXL, Silver) [New · PC Parts and Solutions]",
-   "url": "https://www.amazon.in/dp/B0H1CNLNZ5?aod=1&offer=0"
-  },
-  {
-   "key": "AW2725D",
-   "generic": false,
-   "source": "Amazon.in · other sellers",
-   "retailer": "amazoninothersellers",
-   "price": 64000,
-   "risky": false,
-   "title": "Alienware AW2725D 27\" (68.58 cm) QD-OLED Gaming Monitor with 280Hz Refresh Rate, 0.03ms Response, NVIDIA G-SYNC Compatible, HDCP Supported, Interstellar Indigo Design & Adjustable Stand [New · tech junction]",
-   "url": "https://www.amazon.in/dp/B0FHB4KWBF?aod=1&offer=0"
   },
   {
    "key": "XG27AQDMES",
@@ -1192,6 +1172,16 @@
    "url": "https://www.amazon.in/dp/B0D7HPVQYW"
   },
   {
+   "key": "32G80SH",
+   "generic": false,
+   "source": "Amazon (direct)",
+   "retailer": "amazon",
+   "price": 134999,
+   "risky": false,
+   "title": "Samsung 32\" (80cm) Odyssey OLED G8 Gaming Monitor, 4K UHD, 240 Hz, 0.03ms, Type-C 98W Charging, Glare Free, HDR10+ Gaming, FreeSync Premium Pro, DP, HDMI, Ergonomic Stand (LS32HG800SWXXL, Silver) [New · PC Parts and Solutions] [sold by PC Parts and Solutions]",
+   "url": "https://www.amazon.in/dp/B0H1CNLNZ5"
+  },
+  {
    "key": "27G50SF",
    "generic": false,
    "source": "Amazon (direct)",
@@ -1262,26 +1252,6 @@
    "url": "https://www.smartprix.com/monitors/lenovo-34wd-10-34-inch-wqhd-curved-oled-monitor-ppd1gq16nomb"
   },
   {
-   "key": "PG27AQDM",
-   "generic": false,
-   "source": "Smartprix · Amazon",
-   "retailer": "amazon",
-   "price": 72027,
-   "risky": false,
-   "title": "Asus ROG Swift PG27AQDM 27 inch Quad HD Gaming Monitor",
-   "url": "https://www.smartprix.com/monitors/asus-rog-swift-pg27aqdm-27-inch-quad-hd-gaming-ppd1btl9e4wn"
-  },
-  {
-   "key": "34GS95QE",
-   "generic": false,
-   "source": "Smartprix · Amazon",
-   "retailer": "amazon",
-   "price": 104999,
-   "risky": false,
-   "title": "LG 34GS95QE 34 inch WQHD Gaming Monitor",
-   "url": "https://www.smartprix.com/monitors/lg-34gs95qe-34-inch-ultra-hd-4k-gaming-monitor-ppd1u9vzjaw2"
-  },
-  {
    "key": "49G93SC",
    "generic": false,
    "source": "Smartprix · Amazon",
@@ -1310,6 +1280,16 @@
    "risky": false,
    "title": "LG ‎Ultragear 32GS95UV 32-inch Ultra HD 4K OLED Gaming Monitor",
    "url": "https://www.smartprix.com/monitors/lg-ultragear-32gs95uv-32-inch-ultra-hd-4k-ppd10gg11ku0"
+  },
+  {
+   "key": "34GS95QE",
+   "generic": false,
+   "source": "Smartprix · Amazon",
+   "retailer": "amazon",
+   "price": 104999,
+   "risky": false,
+   "title": "LG 34GS95QE 34 inch WQHD Gaming Monitor",
+   "url": "https://www.smartprix.com/monitors/lg-34gs95qe-34-inch-ultra-hd-4k-gaming-monitor-ppd1u9vzjaw2"
   },
   {
    "key": "57G95SC",
