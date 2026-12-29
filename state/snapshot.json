@@ -1,5 +1,5 @@
 {
- "t": "2026-12-29T11:22:09.322Z",
+ "t": "2026-12-29T11:37:03.452Z",
  "items": [
   {
    "key": "AW2726DM",
@@ -92,6 +92,16 @@
    "url": "https://www.amazon.in/dp/B0HFN6Y3RH"
   },
   {
+   "key": "32G80SH",
+   "generic": false,
+   "source": "Amazon.in",
+   "retailer": "amazon",
+   "price": 93999,
+   "risky": false,
+   "title": "Samsung 32\" (80cm) Odyssey OLED G8 Gaming Monitor, 4K UHD, 240 Hz, 0.03ms, Type-C 98W Charging, Glare Free, HDR10+ Gaming, FreeSync Premium Pro, DP, HDMI, Ergonomic Stand (LS32HG800SWXXL, Silver)",
+   "url": "https://www.amazon.in/dp/B0H1CNLNZ5"
+  },
+  {
    "key": "PG27AQDM",
    "generic": false,
    "source": "Amazon.in",
@@ -130,6 +140,16 @@
    "risky": false,
    "title": "Alienware AW2725D 27\" (68.58 cm) QD-OLED Gaming Monitor with 280Hz Refresh Rate, 0.03ms Response, NVIDIA G-SYNC Compatible, HDCP Supported, Interstellar Indigo Design & Adjustable Stand [New · tech junction]",
    "url": "https://www.amazon.in/dp/B0FHB4KWBF?aod=1&offer=0"
+  },
+  {
+   "key": "32G80SH",
+   "generic": false,
+   "source": "Amazon.in · other sellers",
+   "retailer": "amazoninothersellers",
+   "price": 134999,
+   "risky": false,
+   "title": "Samsung 32\" (80cm) Odyssey OLED G8 Gaming Monitor, 4K UHD, 240 Hz, 0.03ms, Type-C 98W Charging, Glare Free, HDR10+ Gaming, FreeSync Premium Pro, DP, HDMI, Ergonomic Stand (LS32HG800SWXXL, Silver) [New · PC Parts and Solutions]",
+   "url": "https://www.amazon.in/dp/B0H1CNLNZ5?aod=1&offer=0"
   },
   {
    "key": "XG27AQDMES",
@@ -1322,14 +1342,14 @@
    "url": "https://www.amazon.in/dp/B0D7HPVQYW"
   },
   {
-   "key": "32G80SH",
+   "key": "27G50SF",
    "generic": false,
    "source": "Amazon (direct)",
    "retailer": "amazon",
-   "price": 134999,
+   "price": 36499,
    "risky": false,
-   "title": "Samsung 32\" (80cm) Odyssey OLED G8 Gaming Monitor, 4K UHD, 240 Hz, 0.03ms, Type-C 98W Charging, Glare Free, HDR10+ Gaming, FreeSync Premium Pro, DP, HDMI, Ergonomic Stand (LS32HG800SWXXL, Silver) [New · PC Parts and Solutions] [sold by PC Parts and Solutions]",
-   "url": "https://www.amazon.in/dp/B0H1CNLNZ5"
+   "title": "Samsung 27\" Odyssey QD-OLED G5 Gaming Monitor (Smartchoice) |QHD 2560 x 1440|180 Hz|0.03ms|Pantone-Validated|G-Sync|Free Sync|Glarefree|Ports-DP,HDMI,",
+   "url": "https://www.amazon.in/dp/B0G12R9WG3"
   },
   {
    "key": "EX271UZ",
@@ -1340,16 +1360,6 @@
    "risky": false,
    "title": "BenQ MOBIUZ EX271UZ (Smartchoice) 27” 4K UHD 4th Gen QD-OLED 240Hz Gaming Monitor| 0.03ms GtG|HDMI 2.0, DP 1.4|USB-C(90W)|99% DCI-P3|AMD FreeSync Premium Pro|KVM|Height,Swivel, Tilt Adjustable(White)",
    "url": "https://www.amazon.in/dp/B0G1BRCP3V"
-  },
-  {
-   "key": "27G50SF",
-   "generic": false,
-   "source": "Amazon (direct)",
-   "retailer": "amazon",
-   "price": 36499,
-   "risky": false,
-   "title": "Samsung 27\" Odyssey QD-OLED G5 Gaming Monitor (Smartchoice) |QHD 2560 x 1440|180 Hz|0.03ms|Pantone-Validated|G-Sync|Free Sync|Glarefree|Ports-DP,HDMI,",
-   "url": "https://www.amazon.in/dp/B0G12R9WG3"
   },
   {
    "key": "27GS95QE",
