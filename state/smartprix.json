@@ -1,6 +1,6 @@
 {
  "pd1wepqkzkb": {
-  "t": "2026-12-30T11:20:31.171Z",
+  "t": "2026-12-30T17:35:34.906Z",
   "listPrice": 31220,
   "name": "Asus ZenScreen OLED MQ16FC 16 inch WUXGA Portable Monitor",
   "url": "https://www.smartprix.com/monitors/asus-zenscreen-oled-mq16fc-16-inch-wuxga-ppd1wepqkzkb",
@@ -8,11 +8,11 @@
   "rows": []
  },
  "pd1lvg3mewi": {
-  "t": "2026-12-30T11:20:31.602Z",
+  "t": "2026-12-30T17:35:35.363Z",
   "listPrice": 36499,
   "name": "Samsung Odyssey G5 LS27FG502SW 27 inch Quad HD QD-OLED Monitor",
   "url": "https://www.smartprix.com/monitors/samsung-odyssey-g5-ls27fg502sw-27-inch-quad-ppd1lvg3mewi",
-  "drop": 2.571878,
+  "drop": 2.3997178,
   "rows": [
    {
     "store": "Amazon",
@@ -24,7 +24,7 @@
   ]
  },
  "pd1kml1l2fw": {
-  "t": "2026-12-30T11:20:32.034Z",
+  "t": "2026-12-30T17:35:35.779Z",
   "listPrice": 40549,
   "name": "Alienware AW2726DM 27 inch WQHD QD OLED Monitor",
   "url": "https://www.smartprix.com/monitors/alienware-aw2726dm-27-inch-wqhd-qd-oled-monitor-ppd1kml1l2fw",
@@ -56,7 +56,7 @@
   ]
  },
  "pd189kk779y": {
-  "t": "2026-12-30T11:20:32.549Z",
+  "t": "2026-12-30T17:35:36.201Z",
   "listPrice": 46846,
   "name": "LG UltraGear 27GR95QE 27 inch OLED Gaming Monitor",
   "url": "https://www.smartprix.com/monitors/lg-ultragear-27gr95qe-27-inch-oled-gaming-ppd189kk779y",
@@ -72,7 +72,7 @@
   ]
  },
  "pd1t23n11t1": {
-  "t": "2026-12-30T11:20:32.977Z",
+  "t": "2026-12-30T17:35:36.645Z",
   "listPrice": 49999,
   "name": "Acer PE320QK X 32 inch Ultra HD 4K OLED Monitor",
   "url": "https://www.smartprix.com/monitors/acer-pe320qk-x-32-inch-ultra-hd-4k-oled-monitor-ppd1t23n11t1",
@@ -80,7 +80,7 @@
   "rows": []
  },
  "pd1etgwokz0": {
-  "t": "2026-12-30T11:20:33.383Z",
+  "t": "2026-12-30T17:35:37.077Z",
   "listPrice": 49999,
   "name": "AOC U32U4 32 inch UHD 4K QD-OLED Monitor",
   "url": "https://www.smartprix.com/monitors/aoc-u32u4-32-inch-uhd-4k-qd-oled-monitor-ppd1etgwokz0",
@@ -551,11 +551,11 @@
   ]
  },
  "pd16mhpigsk": {
-  "t": "2026-12-30T11:20:34.265Z",
+  "t": "2026-12-30T17:35:37.494Z",
   "listPrice": 113999,
   "name": "ASUS ROG Strix XG32UCWG 32 inch Ultra HD 4K OLED Monitor",
   "url": "https://www.smartprix.com/monitors/asus-rog-strix-xg32ucwg-32-inch-ultra-hd-ppd16mhpigsk",
-  "drop": -4.426042,
+  "drop": -4.0267572,
   "rows": [
    {
     "store": "Flipkart",
