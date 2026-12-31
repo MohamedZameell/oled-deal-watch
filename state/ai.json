@@ -2911,6 +2911,30 @@
    "cond": "new",
    "size": 27,
    "seen": "2026-12-31"
+  },
+  "68.5 cm (27) odyssey oled g6 g60sf qhd 500hz gaming monitor ls27fg602sw (repackaged) [corporate]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "LS27FG602SW",
+   "cond": "renewed",
+   "size": 27,
+   "seen": "2026-12-31"
+  },
+  "68.5 cm (27) odyssey qd-oled g5 gaming monitor with 180 hz refresh rate and 0.03ms response time ls27fg502sw [corporate]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "LS27FG502SW",
+   "cond": "renewed",
+   "size": 27,
+   "seen": "2026-12-31"
+  },
+  "1.24 m odyssey oled g9 gaming monitor with 0.03 ms response time and 144 hz refresh rate ls49dg910sw [corporate]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "LS49DG910SW",
+   "cond": "renewed",
+   "size": null,
+   "seen": "2026-12-31"
   }
  },
  "posts": {
@@ -2958,5 +2982,5 @@
   }
  },
  "day": "2026-12-31",
- "calls": 3
+ "calls": 4
 }
