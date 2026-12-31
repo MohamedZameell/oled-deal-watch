@@ -8,8 +8,8 @@
   "t": "2026-11-11T07:15:59.936Z"
  },
  "27G50SF|samsungindiasamsung": {
-  "price": 36499,
-  "t": "2026-12-03T05:40:48.611Z"
+  "price": 41999,
+  "t": "2026-12-31T20:30:40.082Z"
  },
  "49G93SD|samsungindiasamsung": {
   "price": 86999,
@@ -155,6 +155,22 @@
    "where": "Samsung India · Staff stores",
    "url": "https://www.samsung.com/in/monitors/gaming/odyssey-oled-g6-g60sf-27-inch-500hz-oled-qhd-ls27fg602swxxl/",
    "t": "2026-12-31T08:55:28.033Z"
+  },
+  {
+   "title": "68.5 cm (27) Odyssey QD-OLED G5 Gaming Monitor with 180 Hz refresh rate and 0.03ms response time LS27FG502SW",
+   "price": 41999,
+   "why": "dropped from ₹49,500",
+   "where": "Samsung India · Samsung.com",
+   "url": "https://www.samsung.com/in/monitors/gaming/odyssey-oled-g5-g50sf-27-inch-180hz-oled-qhd-ls27fg502swxxl/",
+   "t": "2026-12-31T20:30:40.082Z"
+  },
+  {
+   "title": "68.5 cm (27) Odyssey QD-OLED G5 Gaming Monitor with 180 Hz refresh rate and 0.03ms response time LS27FG502SW [Corporate]",
+   "price": 40199,
+   "why": "dropped from ₹49,500",
+   "where": "Samsung India · Staff stores",
+   "url": "https://www.samsung.com/in/monitors/gaming/odyssey-oled-g5-g50sf-27-inch-180hz-oled-qhd-ls27fg502swxxl/",
+   "t": "2026-12-31T20:30:40.082Z"
   }
  ],
  "AW2726DM|amazon": {
@@ -582,5 +598,9 @@
  "bhid|63~B0FNQDNGXY": {
   "price": 39900,
   "t": "2026-12-25T09:15:34.022Z"
+ },
+ "27G50SF|samsungindiastaffstores": {
+  "price": 40199,
+  "t": "2026-12-31T20:30:40.082Z"
  }
 }
