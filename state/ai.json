@@ -2935,6 +2935,14 @@
    "cond": "renewed",
    "size": null,
    "seen": "2026-12-31"
+  },
+  "1.24 m odyssey oled g9 gaming monitor with 0.03 ms response time and 144 hz refresh rate ls49dg910sw [business]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "LS49DG910SW",
+   "cond": "new",
+   "size": null,
+   "seen": "2026-12-31"
   }
  },
  "posts": {
@@ -2982,5 +2990,5 @@
   }
  },
  "day": "2026-12-31",
- "calls": 4
+ "calls": 5
 }
