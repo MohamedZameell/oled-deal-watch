@@ -187,6 +187,22 @@
    "where": "Samsung India · Staff stores",
    "url": "https://www.samsung.com/in/monitors/gaming/odyssey-oled-g9-g91sd-49-inch-144hz-curved-dual-qhd-ls49dg910swxxl/",
    "t": "2026-12-31T20:55:27.265Z"
+  },
+  {
+   "title": "68.5 cm (27) Odyssey QD-OLED G5 Gaming Monitor with 180 Hz refresh rate and 0.03ms response time LS27FG502SW [Corporate/Student/Business]",
+   "price": 33999,
+   "why": "dropped from ₹40,199",
+   "where": "Samsung India · Staff stores",
+   "url": "https://www.samsung.com/in/monitors/gaming/odyssey-oled-g5-g50sf-27-inch-180hz-oled-qhd-ls27fg502swxxl/",
+   "t": "2026-12-31T21:45:24.694Z"
+  },
+  {
+   "title": "1.24 m Odyssey OLED G9 Gaming Monitor with 0.03 ms response time and 144 Hz refresh rate LS49DG910SW [Corporate/Student/Business]",
+   "price": 71999,
+   "why": "dropped from ₹77,499",
+   "where": "Samsung India · Staff stores",
+   "url": "https://www.samsung.com/in/monitors/gaming/odyssey-oled-g9-g91sd-49-inch-144hz-curved-dual-qhd-ls49dg910swxxl/",
+   "t": "2026-12-31T21:45:24.694Z"
   }
  ],
  "AW2726DM|amazon": {
@@ -495,8 +511,8 @@
   "t": "2026-12-22T12:00:48.261Z"
  },
  "49G91SD|samsungindiastaffstores": {
-  "price": 77499,
-  "t": "2026-12-31T20:55:27.265Z"
+  "price": 71999,
+  "t": "2026-12-31T21:45:24.694Z"
  },
  "lst|flipkart.com/tonzo-190-5-cm-75-inch-4k-ultra-hd-oled-panel-monitor-interactive-flat-display-camera-8gb-128gb-android-14/p/itm36059ebff0674|flipkart": {
   "price": 161614,
@@ -616,7 +632,7 @@
   "t": "2026-12-25T09:15:34.022Z"
  },
  "27G50SF|samsungindiastaffstores": {
-  "price": 40199,
-  "t": "2026-12-31T20:30:40.082Z"
+  "price": 33999,
+  "t": "2026-12-31T21:45:24.694Z"
  }
 }
