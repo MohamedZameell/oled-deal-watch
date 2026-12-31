@@ -2895,6 +2895,14 @@
    "cond": "new",
    "size": 27,
    "seen": "2026-12-31"
+  },
+  "68.5 cm (27) odyssey oled g8 g80sh 4k 240hz gaming monitor ls27hg800sw [business]": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": "G80SH",
+   "cond": "new",
+   "size": 27,
+   "seen": "2026-12-31"
   }
  },
  "posts": {
@@ -2942,5 +2950,5 @@
   }
  },
  "day": "2026-12-31",
- "calls": 1
+ "calls": 2
 }
