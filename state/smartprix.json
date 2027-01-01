@@ -622,22 +622,22 @@
   ]
  },
  "pd106y23096": {
-  "t": "2027-01-01T11:50:28.689Z",
-  "listPrice": 110999,
+  "t": "2027-01-01T12:05:50.472Z",
+  "listPrice": 116999,
   "name": "LG UltraGear 48GQ900-B 48 Inch UHD 4K OLED Gaming Monitor",
   "url": "https://www.smartprix.com/monitors/lg-ultragear-48gq900-b-48-inch-uhd-4k-oled-ppd106y23096",
   "drop": 0,
   "rows": [
    {
-    "store": "Flipkart",
-    "price": 110999,
+    "store": "Amazon",
+    "price": 116999,
     "stock": "OUT_OF_STOCK",
     "cond": "new",
     "offers": []
    },
    {
-    "store": "Amazon",
-    "price": 116999,
+    "store": "Flipkart",
+    "price": 160000,
     "stock": "OUT_OF_STOCK",
     "cond": "new",
     "offers": []
