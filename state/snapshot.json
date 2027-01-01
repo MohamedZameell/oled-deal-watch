@@ -1,5 +1,5 @@
 {
- "t": "2027-01-01T01:53:59.760Z",
+ "t": "2027-01-01T02:07:22.349Z",
  "items": [
   {
    "key": "AW2726DM",
@@ -10,16 +10,6 @@
    "risky": false,
    "title": "Alienware AW2726DM (Smartchoice) 26.5\" QD OLED Monitor|99% DCI-P3,0.03ms GTG,240Hz|AMD FreeSync Premium|HDMI*2,DP 1.4|Infinite Contrast, 200cd/m2(typical), 400cd/m2 (HDR peak, APL 10%) Brightness|Ergo",
    "url": "https://www.amazon.in/dp/B0GYG3VLMR"
-  },
-  {
-   "key": "27G80SH",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 82999,
-   "risky": false,
-   "title": "Samsung 27\" Odyssey OLED G8 Gaming Monitor, 4K UHD, 240 Hz, 0.03ms, Type-C 98W Charging, Glare Free, HDR10+ Gaming, FreeSync Premium Pro, DP, HDMI, Ergonomic Stand (LS27HG800SWXXL, Silver)",
-   "url": "https://www.amazon.in/dp/B0H41XJ8JF"
   },
   {
    "key": "AW2725D",
@@ -42,14 +32,14 @@
    "url": "https://www.amazon.in/dp/B0F99Y979X"
   },
   {
-   "key": "XG27ACDMS",
+   "key": "27G80SH",
    "generic": false,
    "source": "Amazon.in",
    "retailer": "amazon",
-   "price": 66839,
+   "price": 82999,
    "risky": false,
-   "title": "ASUS ROG Strix OLED XG27ACDMS Gaming Monitor ― 27-inch (26.5-inch viewable) 1440p QD-OLED Panel, 280 Hz, 0.03 ms, Custom heatsink, Neo Proximity Sensor, OLED Care Pro, G-SYNC® Compatible, 99% DCI-P3",
-   "url": "https://www.amazon.in/dp/B0FQV3222X"
+   "title": "Samsung 27\" Odyssey OLED G8 Gaming Monitor, 4K UHD, 240 Hz, 0.03ms, Type-C 98W Charging, Glare Free, HDR10+ Gaming, FreeSync Premium Pro, DP, HDMI, Ergonomic Stand (LS27HG800SWXXL, Silver)",
+   "url": "https://www.amazon.in/dp/B0H41XJ8JF"
   },
   {
    "key": "27GX790A",
@@ -60,6 +50,16 @@
    "risky": false,
    "title": "LG 27GX790A-B Smartchoice 27 inch Ultragear OLED Gaming Monitor QHD 1440p 480Hz, 0.03ms, DisplayPort 2.1, True Black 400, NVIDIA G-Sync, AMD FreeSync Premium Pro, USB, Tilt/Height/Swivel/Pivot Stand",
    "url": "https://www.amazon.in/dp/B0FJFT8FM1"
+  },
+  {
+   "key": "XG27ACDMS",
+   "generic": false,
+   "source": "Amazon.in",
+   "retailer": "amazon",
+   "price": 66839,
+   "risky": false,
+   "title": "ASUS ROG Strix OLED XG27ACDMS Gaming Monitor ― 27-inch (26.5-inch viewable) 1440p QD-OLED Panel, 280 Hz, 0.03 ms, Custom heatsink, Neo Proximity Sensor, OLED Care Pro, G-SYNC® Compatible, 99% DCI-P3",
+   "url": "https://www.amazon.in/dp/B0FQV3222X"
   },
   {
    "key": "AW3225QF",
@@ -122,6 +122,16 @@
    "url": "https://www.amazon.in/dp/B0BSLKDLMV"
   },
   {
+   "key": "AW2725D",
+   "generic": false,
+   "source": "Amazon.in · other sellers",
+   "retailer": "amazoninothersellers",
+   "price": 64000,
+   "risky": false,
+   "title": "Alienware AW2725D 27\" (68.58 cm) QD-OLED Gaming Monitor with 280Hz Refresh Rate, 0.03ms Response, NVIDIA G-SYNC Compatible, HDCP Supported, Interstellar Indigo Design & Adjustable Stand [New · tech junction]",
+   "url": "https://www.amazon.in/dp/B0FHB4KWBF?aod=1&offer=0"
+  },
+  {
    "key": "MPG341CQPX",
    "generic": false,
    "source": "Amazon.in · other sellers",
@@ -142,14 +152,44 @@
    "url": "https://www.amazon.in/dp/B0H1CNLNZ5?aod=1&offer=0"
   },
   {
-   "key": "AW2725D",
+   "key": "XG27ACDMS",
    "generic": false,
-   "source": "Amazon.in · other sellers",
-   "retailer": "amazoninothersellers",
-   "price": 64000,
+   "source": "Vedant Computers",
+   "retailer": "vedantcomputers",
+   "price": 61250,
    "risky": false,
-   "title": "Alienware AW2725D 27\" (68.58 cm) QD-OLED Gaming Monitor with 280Hz Refresh Rate, 0.03ms Response, NVIDIA G-SYNC Compatible, HDCP Supported, Interstellar Indigo Design & Adjustable Stand [New · tech junction]",
-   "url": "https://www.amazon.in/dp/B0FHB4KWBF?aod=1&offer=0"
+   "title": "Asus ROG Strix XG27ACDMS 27 inch QHD QD-OLED 280Hz HDR10 Monitor",
+   "url": "https://www.vedantcomputers.com/asus-27inch-rog-strix-oled-xg27acdms?search=oled%20monitor"
+  },
+  {
+   "key": "XG27AQDMES",
+   "generic": false,
+   "source": "Vedant Computers",
+   "retailer": "vedantcomputers",
+   "price": 52050,
+   "risky": false,
+   "title": "Asus ROG Strix XG27AQDMES 27 inch QHD QD-OLED 240Hz HDR10 Monitor",
+   "url": "https://www.vedantcomputers.com/asus-27inch-xg27aqdmes?search=oled%20monitor"
+  },
+  {
+   "key": "AW2726DM",
+   "generic": false,
+   "source": "Vedant Computers",
+   "retailer": "vedantcomputers",
+   "price": 38490,
+   "risky": false,
+   "title": "Dell Alienware 27 AW2726DM 240Hz QD-OLED WQHD Gaming Monitor",
+   "url": "https://www.vedantcomputers.com/dell-27inch-aw2726dm?search=oled%20monitor"
+  },
+  {
+   "key": "MAG321UP",
+   "generic": false,
+   "source": "Vedant Computers",
+   "retailer": "vedantcomputers",
+   "price": 93270,
+   "risky": false,
+   "title": "MSI MAG 321UP QD-OLED X24 32 Inch QD-OLED UHD 240Hz Gaming Monitor",
+   "url": "https://www.vedantcomputers.com/msi-32inch-mag-321up-qd-oled-x24?search=oled%20monitor"
   },
   {
    "key": "49G93SD",
@@ -1252,6 +1292,16 @@
    "url": "https://www.amazon.in/dp/B0G1BRCP3V"
   },
   {
+   "key": "27GS95QE",
+   "generic": false,
+   "source": "Amazon (direct)",
+   "retailer": "amazon",
+   "price": 79999,
+   "risky": false,
+   "title": "LG 27 inch Ultragear OLED QHD Gaming Monitor(2560 x 1440) 240Hz, 0.03ms, G-Sync Compatible, AMD FreeSync™, 1.5M:1 Contrast Ratio, HDR True Black 400, virtually Borderless,Height, Pivot,Tilt,27GS95QE",
+   "url": "https://www.amazon.in/dp/B0D7HHPW2W"
+  },
+  {
    "key": "AI MOBIUZEX271QZ",
    "generic": false,
    "source": "Amazon (direct)",
@@ -1270,16 +1320,6 @@
    "risky": false,
    "title": "Lenovo Legion Pro 32UD-10 31.5\" 4K UHD (3840x2160) OLED Gaming Monitor, 240Hz, 0.03ms, DisplayHDR True Black 400, FreeSync Premium Pro, 99% DCI-P3, USB-C PD, HDMI 2.1, 69D0GACBIN",
    "url": "https://www.amazon.in/dp/B0HFNBWVHV"
-  },
-  {
-   "key": "27GS95QE",
-   "generic": false,
-   "source": "Amazon (direct)",
-   "retailer": "amazon",
-   "price": 79999,
-   "risky": false,
-   "title": "LG 27 inch Ultragear OLED QHD Gaming Monitor(2560 x 1440) 240Hz, 0.03ms, G-Sync Compatible, AMD FreeSync™, 1.5M:1 Contrast Ratio, HDR True Black 400, virtually Borderless,Height, Pivot,Tilt,27GS95QE",
-   "url": "https://www.amazon.in/dp/B0D7HHPW2W"
   },
   {
    "key": "CO49DQ",
@@ -1302,16 +1342,6 @@
    "url": "https://www.smartprix.com/monitors/samsung-odyssey-g5-ls27fg502sw-27-inch-quad-ppd1lvg3mewi"
   },
   {
-   "key": "AW2725DF",
-   "generic": false,
-   "source": "Amazon (direct)",
-   "retailer": "amazon",
-   "price": 95990,
-   "risky": false,
-   "title": "Alienware AW2725DF 27-inch QD-OLED Gaming Monitor, QHD 2560x1440, 360 Hz [sold by ShopForBest]",
-   "url": "https://www.amazon.in/dp/B0CZSGWLD5"
-  },
-  {
    "key": "XG2738",
    "generic": false,
    "source": "Smartprix · Amazon",
@@ -1320,6 +1350,16 @@
    "risky": false,
    "title": "ViewSonic XG2738-2K-OLED 27 inch Quad HD Gaming Monitor",
    "url": "https://www.smartprix.com/monitors/viewsonic-xg2738-2k-oled-27-inch-quad-hd-ppd1mv20omxg"
+  },
+  {
+   "key": "AW2725DF",
+   "generic": false,
+   "source": "Amazon (direct)",
+   "retailer": "amazon",
+   "price": 95990,
+   "risky": false,
+   "title": "Alienware AW2725DF 27-inch QD-OLED Gaming Monitor, QHD 2560x1440, 360 Hz [sold by ShopForBest]",
+   "url": "https://www.amazon.in/dp/B0CZSGWLD5"
   },
   {
    "key": "XG27AQDMG",
@@ -1332,16 +1372,6 @@
    "url": "https://www.amazon.in/dp/B0CZWM44QP"
   },
   {
-   "key": "FO32U2P",
-   "generic": false,
-   "source": "Amazon (direct)",
-   "retailer": "amazon",
-   "price": 114999,
-   "risky": false,
-   "title": "GIGABYTE AORUS FO32U2P 32\" (31.5\") OLED, 3840 x 2160 (UHD), 240Hz, 0.03 ms (GTG), FreeSync Premium Pro, HDR True Black 400, KVM",
-   "url": "https://www.amazon.in/dp/B0DHCDH19M"
-  },
-  {
    "key": "39GX900A",
    "generic": false,
    "source": "Smartprix · Amazon",
@@ -1350,6 +1380,16 @@
    "risky": false,
    "title": "LG UltraGear 39GX900A 39 inch WQHD Gaming Monitor",
    "url": "https://www.smartprix.com/monitors/lg-ultragear-39gx900a-39-inch-wqhd-gaming-ppd1jyw8h682"
+  },
+  {
+   "key": "FO32U2P",
+   "generic": false,
+   "source": "Amazon (direct)",
+   "retailer": "amazon",
+   "price": 114999,
+   "risky": false,
+   "title": "GIGABYTE AORUS FO32U2P 32\" (31.5\") OLED, 3840 x 2160 (UHD), 240Hz, 0.03 ms (GTG), FreeSync Premium Pro, HDR True Black 400, KVM",
+   "url": "https://www.amazon.in/dp/B0DHCDH19M"
   },
   {
    "key": "LEGION27Q-10",
