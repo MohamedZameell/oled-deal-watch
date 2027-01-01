@@ -1,5 +1,5 @@
 {
- "t": "2027-01-01T17:07:13.584Z",
+ "t": "2027-01-01T17:21:58.079Z",
  "items": [
   {
    "key": "AW2726DM",
@@ -1312,16 +1312,6 @@
    "url": "https://www.amazon.in/dp/B0D7HPVQYW"
   },
   {
-   "key": "AW2725DF",
-   "generic": false,
-   "source": "Amazon (direct)",
-   "retailer": "amazon",
-   "price": 95990,
-   "risky": false,
-   "title": "Alienware AW2725DF 27-inch QD-OLED Gaming Monitor, QHD 2560x1440, 360 Hz [sold by ShopForBest]",
-   "url": "https://www.amazon.in/dp/B0CZSGWLD5"
-  },
-  {
    "key": "XG2738",
    "generic": false,
    "source": "Amazon (direct)",
@@ -1330,6 +1320,16 @@
    "risky": false,
    "title": "ViewSonic XG2738-2K-OLED 27-inch QHD QD-OLED Gaming Monitor | 240Hz Refresh Rate | 0.03ms GTG | HDR10 | Ergonomic Adjustable Stand| AMD FreeSync | NVIDIA G-SYNC Compatible | HDMI",
    "url": "https://www.amazon.in/dp/B0GL83RWPV"
+  },
+  {
+   "key": "AW2725DF",
+   "generic": false,
+   "source": "Amazon (direct)",
+   "retailer": "amazon",
+   "price": 95990,
+   "risky": false,
+   "title": "Alienware AW2725DF 27-inch QD-OLED Gaming Monitor, QHD 2560x1440, 360 Hz [sold by ShopForBest]",
+   "url": "https://www.amazon.in/dp/B0CZSGWLD5"
   },
   {
    "key": "XG27AQDMG",
