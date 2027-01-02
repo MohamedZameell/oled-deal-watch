@@ -1,5 +1,5 @@
 {
- "t": "2027-01-02T13:06:41.508Z",
+ "t": "2027-01-02T13:21:54.310Z",
  "items": [
   {
    "key": "AW2726DM",
@@ -52,14 +52,34 @@
    "url": "https://www.amazon.in/dp/B0FJFT8FM1"
   },
   {
-   "key": "PG27AQDM",
+   "key": "XG27ACDMS",
    "generic": false,
    "source": "Amazon.in",
    "retailer": "amazon",
-   "price": 72027,
+   "price": 66839,
    "risky": false,
-   "title": "ASUS ROG Swift 27”1440P OLED DSC Gaming Monitor (PG27AQDM) - QHD (2560x1440), 240Hz, 0.03ms, G-SYNC Compatible, Anti-Glare Micro-Texture Coating, 99% DCI-P3, True 10-bit, DisplayPort,Black",
-   "url": "https://www.amazon.in/dp/B0C32SVFDQ"
+   "title": "ASUS ROG Strix OLED XG27ACDMS Gaming Monitor ― 27-inch (26.5-inch viewable) 1440p QD-OLED Panel, 280 Hz, 0.03 ms, Custom heatsink, Neo Proximity Sensor, OLED Care Pro, G-SYNC® Compatible, 99% DCI-P3",
+   "url": "https://www.amazon.in/dp/B0FQV3222X"
+  },
+  {
+   "key": "AI 69D0GACBIN",
+   "generic": false,
+   "source": "Amazon.in",
+   "retailer": "amazon",
+   "price": 74998,
+   "risky": false,
+   "title": "Lenovo Legion Pro 32UD-10 31.5\" 4K UHD (3840x2160) OLED Gaming Monitor, 240Hz, 0.03ms, DisplayHDR True Black 400, FreeSync Premium Pro, 99% DCI-P3, USB-C PD, HDMI 2.1, 69D0GACBIN",
+   "url": "https://www.amazon.in/dp/B0HFNBWVHV"
+  },
+  {
+   "key": "MPG341CQPX",
+   "generic": false,
+   "source": "Amazon.in",
+   "retailer": "amazon",
+   "price": 101999,
+   "risky": false,
+   "title": "MSI MPG 341CQPX QD-OLED 34 Inch 2K UWQHD Curved Gaming Monitor - 3440 x 1440(21:9) QD-OLED Panel, 240Hz / 0.03ms, 99.3% DCI-P3, ΔE≤2, DisplayHDR True Black 400, DP 1.4a, HDMI 2.1, USB Type C(PD:98W)",
+   "url": "https://www.amazon.in/dp/B0DKNZSP3Q"
   },
   {
    "key": "AW3225QF",
@@ -82,56 +102,6 @@
    "url": "https://www.amazon.in/dp/B0HFN6Y3RH"
   },
   {
-   "key": "XG27ACDMS",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 66839,
-   "risky": false,
-   "title": "ASUS ROG Strix OLED XG27ACDMS Gaming Monitor ― 27-inch (26.5-inch viewable) 1440p QD-OLED Panel, 280 Hz, 0.03 ms, Custom heatsink, Neo Proximity Sensor, OLED Care Pro, G-SYNC® Compatible, 99% DCI-P3",
-   "url": "https://www.amazon.in/dp/B0FQV3222X"
-  },
-  {
-   "key": "AI 69D0GACBIN",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 74998,
-   "risky": false,
-   "title": "Lenovo Legion Pro 32UD-10 31.5\" 4K UHD (3840x2160) OLED Gaming Monitor, 240Hz, 0.03ms, DisplayHDR True Black 400, FreeSync Premium Pro, 99% DCI-P3, USB-C PD, HDMI 2.1, 69D0GACBIN",
-   "url": "https://www.amazon.in/dp/B0HFNBWVHV"
-  },
-  {
-   "key": "EX271UZ",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 91998,
-   "risky": false,
-   "title": "BenQ MOBIUZ EX271UZ (Smartchoice) 27” 4K UHD 4th Gen QD-OLED 240Hz Gaming Monitor| 0.03ms GtG|HDMI 2.0, DP 1.4|USB-C(90W)|99% DCI-P3|AMD FreeSync Premium Pro|KVM|Height,Swivel, Tilt Adjustable(White)",
-   "url": "https://www.amazon.in/dp/B0G1BRCP3V"
-  },
-  {
-   "key": "AI MOBIUZEX271QZ",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 85998,
-   "risky": false,
-   "title": "BenQ MOBIUZ EX271QZ 27”(Smartchoice) 2K QHD 3rd Gen QD-OLED 500Hz Gaming Monitor| 0.03ms GtG|HDMI 2.1, DP 1.4|USB-C|99% DCI-P3|AMD FreeSync Premium Pro|Height,Swivel, Tilt Adjustable(White)",
-   "url": "https://www.amazon.in/dp/B0GXVHF621"
-  },
-  {
-   "key": "MPG341CQPX",
-   "generic": false,
-   "source": "Amazon.in",
-   "retailer": "amazon",
-   "price": 101999,
-   "risky": false,
-   "title": "MSI MPG 341CQPX QD-OLED 34 Inch 2K UWQHD Curved Gaming Monitor - 3440 x 1440(21:9) QD-OLED Panel, 240Hz / 0.03ms, 99.3% DCI-P3, ΔE≤2, DisplayHDR True Black 400, DP 1.4a, HDMI 2.1, USB Type C(PD:98W)",
-   "url": "https://www.amazon.in/dp/B0DKNZSP3Q"
-  },
-  {
    "key": "27GS95QE",
    "generic": false,
    "source": "Amazon.in",
@@ -142,14 +112,14 @@
    "url": "https://www.amazon.in/dp/B0D7HHPW2W"
   },
   {
-   "key": "MAG321UPX",
+   "key": "EX271UZ",
    "generic": false,
-   "source": "Amazon (direct)",
+   "source": "Amazon.in",
    "retailer": "amazon",
-   "price": 103298,
+   "price": 91998,
    "risky": false,
-   "title": "MSI MAG 321UPX QD-OLED 31.5 Inch 4K UHD Flat Gaming Monitor - 3840 x 2160 Quantum Dot OLED Panel, 240Hz / 0.03ms, 99% DCI-P3, DisplayHDR True Black 400, KVM - DP 1.4a, HDMI 2.1, USB Type-C",
-   "url": "https://www.amazon.in/dp/B0BSLKDLMV"
+   "title": "BenQ MOBIUZ EX271UZ (Smartchoice) 27” 4K UHD 4th Gen QD-OLED 240Hz Gaming Monitor| 0.03ms GtG|HDMI 2.0, DP 1.4|USB-C(90W)|99% DCI-P3|AMD FreeSync Premium Pro|KVM|Height,Swivel, Tilt Adjustable(White)",
+   "url": "https://www.amazon.in/dp/B0G1BRCP3V"
   },
   {
    "key": "AW2725D",
@@ -170,46 +140,6 @@
    "risky": false,
    "title": "MSI MPG 341CQPX QD-OLED 34 Inch 2K UWQHD Curved Gaming Monitor - 3440 x 1440(21:9) QD-OLED Panel, 240Hz / 0.03ms, 99.3% DCI-P3, ΔE≤2, DisplayHDR True Black 400, DP 1.4a, HDMI 2.1, USB Type C(PD:98W) [New · Amazeo My Pride]",
    "url": "https://www.amazon.in/dp/B0DKNZSP3Q?aod=1&offer=0"
-  },
-  {
-   "key": "XG27ACDMS",
-   "generic": false,
-   "source": "Vedant Computers",
-   "retailer": "vedantcomputers",
-   "price": 61250,
-   "risky": false,
-   "title": "Asus ROG Strix XG27ACDMS 27 inch QHD QD-OLED 280Hz HDR10 Monitor",
-   "url": "https://www.vedantcomputers.com/asus-27inch-rog-strix-oled-xg27acdms?search=oled%20monitor"
-  },
-  {
-   "key": "XG27AQDMES",
-   "generic": false,
-   "source": "Vedant Computers",
-   "retailer": "vedantcomputers",
-   "price": 52050,
-   "risky": false,
-   "title": "Asus ROG Strix XG27AQDMES 27 inch QHD QD-OLED 240Hz HDR10 Monitor",
-   "url": "https://www.vedantcomputers.com/asus-27inch-xg27aqdmes?search=oled%20monitor"
-  },
-  {
-   "key": "AW2726DM",
-   "generic": false,
-   "source": "Vedant Computers",
-   "retailer": "vedantcomputers",
-   "price": 38490,
-   "risky": false,
-   "title": "Dell Alienware 27 AW2726DM 240Hz QD-OLED WQHD Gaming Monitor",
-   "url": "https://www.vedantcomputers.com/dell-27inch-aw2726dm?search=oled%20monitor"
-  },
-  {
-   "key": "MAG321UP",
-   "generic": false,
-   "source": "Vedant Computers",
-   "retailer": "vedantcomputers",
-   "price": 93270,
-   "risky": false,
-   "title": "MSI MAG 321UP QD-OLED X24 32 Inch QD-OLED UHD 240Hz Gaming Monitor",
-   "url": "https://www.vedantcomputers.com/msi-32inch-mag-321up-qd-oled-x24?search=oled%20monitor"
   },
   {
    "key": "49G93SD",
@@ -350,146 +280,6 @@
    "risky": false,
    "title": "SAMSUNG Odyssey LS49DG910SWXXL 49 Inch DQHD 144Hz Oled Panel 99% SRGB 0.03MS AMD Freesync Gaming Monitor (Silver)",
    "url": "https://elitehubs.com/products/samsung-odyssey-ls49dg910swxxl-49-inch-dqhd-144hz-oled-panel-99-srgb-0-03ms-amd-freesync-gaming-monitor-silver"
-  },
-  {
-   "key": "AI S3225QC",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 75790,
-   "risky": false,
-   "title": "Dell S3225QC 32 inch 120Hz 4K QD-OLED Monitor HDR Dolby Vision",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/dell-s3225qc-32-inch-120hz-4k-qd-oled-monitor-hdr-dolby-vision/"
-  },
-  {
-   "key": "AW3926QW",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 121520,
-   "risky": false,
-   "title": "Dell Alienware AW3926QW 39 Inch 5K OLED Curved Gaming Monitor",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/dell-alienware-aw3926qw-39-inch-5k-oled-curved-gaming-monitor/"
-  },
-  {
-   "key": "AI MOBIUZEX271QZ",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 95480,
-   "risky": false,
-   "title": "BenQ MOBIUZ EX271QZ 27 2K QHD 3rd Gen QD-OLED 500Hz Gaming Monitor",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/benq-mobiuz-ex271qz-27-2k-qhd-3rd-gen-qd-oled-500hz-gaming-monitor/"
-  },
-  {
-   "key": "AW2725DF",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 72912,
-   "risky": false,
-   "title": "Dell Alienware 27 Inch 360Hz QD-OLED Gaming Monitor AW2725DF",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/dell-alienware-27-inch-360hz-qd-oled-gaming-monitor-aw2725df/"
-  },
-  {
-   "key": "AW2725Q",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 87131,
-   "risky": false,
-   "title": "Dell Alienware AW2725Q 27 inch 4K QD-OLED Gaming Monitor",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/alienware-aw2725q-27-inch-4k-qd-oled-gaming-monitor/"
-  },
-  {
-   "key": "AW3425DW",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 78541,
-   "risky": false,
-   "title": "Dell Alienware 34 inch 240Hz QD-OLED Gaming Monitor AW3425DW",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/dell-alienware-34-inch-240hz-qd-oled-gaming-monitor-aw3425dw/"
-  },
-  {
-   "key": "39GS95QE",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 123760,
-   "risky": false,
-   "title": "LG 39GS95QE 39 inch Ultragear OLED Curved Gaming Monitor Black",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/lg-39gs95qe-39-inch-ultragear-oled-curved-gaming-monitor-black/"
-  },
-  {
-   "key": "49G93SD",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 91000,
-   "risky": false,
-   "title": "Samsung Odyssey OLED G9 2K DQHD 49 Inch 240Hz 5120 x 1440 Resolution Panel Gaming Monitors LS49DG930SWXXL",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/samsung-49-inch-240hz-5120-x-1440-resolution-0-03ms-response-time-oled-panel-gaming-monitors-ls49dg930swxxl/"
-  },
-  {
-   "key": "49G91SD",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 79560,
-   "risky": false,
-   "title": "Samsung Odyssey OLED G9 49 Inch 144Hz 5120 x 1440 Resolution 0.03ms Response Time OLED Panel Gaming Monitors LS49DG910SWXXL",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/samsung-49-inch-144hz-5120-x-1440-resolution-0-03ms-response-time-oled-panel-gaming-monitors-ls49dg910swxxl/"
-  },
-  {
-   "key": "27GX790A",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 86996,
-   "risky": false,
-   "title": "LG UltraGear 27GX790A-B 27 inch 480Hz OLED QHD 1440P Gaming Monitor",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/lg-ultragear-27gx790a-b-27-inch-480hz-oled-qhd-1440p-gaming-monitor/"
-  },
-  {
-   "key": "FO27Q2",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 62693,
-   "risky": false,
-   "title": "Gigabyte AORUS FO27Q2 27 inch Inch OLED 1440p 240 Hz Gaming Monitor Black",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-aorus-fo27q2-27-inch-inch-oled-1440p-240-hz-gaming-monitor-black/"
-  },
-  {
-   "key": "CO49DQ",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 89374,
-   "risky": false,
-   "title": "Gigabyte Aorus CO49DQ 49 Inch QD OLED 144Hz DQHD Ultrawide Curved Gaming Monitor",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/gigabyte-aorus-co49dq-49-inch-qd-oled-144hz-dqhd-ultrawide-curved-gaming-monitor-2/"
-  },
-  {
-   "key": "32G80SH",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 90520,
-   "risky": false,
-   "title": "Samsung Odyssey OLED G8 LS32HG800SWXXL 32-inch 4K UHD QD-OLED Gaming Monitor LS32HG800SWXXL",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/samsung-odyssey-g8-32-inch-oled-4k-gaming-monitor-ls32hg800swxxl/"
-  },
-  {
-   "key": "EX271UZ",
-   "generic": false,
-   "source": "PrimeABGB",
-   "retailer": "primeabgb",
-   "price": 87516,
-   "risky": false,
-   "title": "BenQ MOBIUZ EX271UZ 27″ 4K HDR 240 Hz OLED Gaming Monitor (White)",
-   "url": "https://www.primeabgb.com/online-price-reviews-india/benq-mobiuz-ex271uz-27-4k-hdr-240-hz-oled-gaming-monitor-white/"
   },
   {
    "key": "MAG321UP",
@@ -1302,6 +1092,16 @@
    "url": "https://www.flipkart.com/samsung-ls27hg612swxxl-odyssey-qd-oled-g6-68-58-cm-27-inch-quad-hd-oled-panel-gaming-monitor-2560-x-1440-height-adjust-pantone-validated-glarefree-truebright-300-free-sync/p/itmc5ce58845dfe3"
   },
   {
+   "key": "AI MOBIUZEX271QZ",
+   "generic": false,
+   "source": "Amazon (direct)",
+   "retailer": "amazon",
+   "price": 85998,
+   "risky": false,
+   "title": "BenQ MOBIUZ EX271QZ 27”(Smartchoice) 2K QHD 3rd Gen QD-OLED 500Hz Gaming Monitor| 0.03ms GtG|HDMI 2.1, DP 1.4|USB-C|99% DCI-P3|AMD FreeSync Premium Pro|Height,Swivel, Tilt Adjustable(White)",
+   "url": "https://www.amazon.in/dp/B0GXVHF621"
+  },
+  {
    "key": "32G80SH",
    "generic": false,
    "source": "Amazon (direct)",
@@ -1310,6 +1110,16 @@
    "risky": false,
    "title": "Samsung 32\" (80cm) Odyssey OLED G8 Gaming Monitor, 4K UHD, 240 Hz, 0.03ms, Type-C 98W Charging, Glare Free, HDR10+ Gaming, FreeSync Premium Pro, DP, HDMI, Ergonomic Stand (LS32HG800SWXXL, Silver) [sold by PC Parts and Solutions]",
    "url": "https://www.amazon.in/dp/B0H1CNLNZ5"
+  },
+  {
+   "key": "MAG321UPX",
+   "generic": false,
+   "source": "Amazon (direct)",
+   "retailer": "amazon",
+   "price": 103298,
+   "risky": false,
+   "title": "MSI MAG 321UPX QD-OLED 31.5 Inch 4K UHD Flat Gaming Monitor - 3840 x 2160 Quantum Dot OLED Panel, 240Hz / 0.03ms, 99% DCI-P3, DisplayHDR True Black 400, KVM - DP 1.4a, HDMI 2.1, USB Type-C",
+   "url": "https://www.amazon.in/dp/B0BSLKDLMV"
   },
   {
    "key": "CO49DQ",
@@ -1410,6 +1220,16 @@
    "risky": false,
    "title": "Lenovo Legion Pro 34WD-10 34 inch WQHD OLED Monitor",
    "url": "https://www.smartprix.com/monitors/lenovo-34wd-10-34-inch-wqhd-curved-oled-monitor-ppd1gq16nomb"
+  },
+  {
+   "key": "PG27AQDM",
+   "generic": false,
+   "source": "Smartprix · Amazon",
+   "retailer": "amazon",
+   "price": 72027,
+   "risky": false,
+   "title": "Asus ROG Swift PG27AQDM 27 inch Quad HD Gaming Monitor",
+   "url": "https://www.smartprix.com/monitors/asus-rog-swift-pg27aqdm-27-inch-quad-hd-gaming-ppd1btl9e4wn"
   },
   {
    "key": "34GS95QE",
