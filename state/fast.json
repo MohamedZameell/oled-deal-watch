@@ -211,6 +211,14 @@
    "where": "Amazon",
    "url": "https://www.amazon.in/dp/B0HFNBWVHV",
    "t": "2027-01-01T19:50:33.764Z"
+  },
+  {
+   "title": "Dell S3225QC 31.6 Inch 4K QD-OLED 120Hz Monitor with Dolby Vision, USB-C 90W and 5 Speakers",
+   "price": 67950,
+   "why": "dropped from ₹74,250 at this listing",
+   "where": "TPS Technologies",
+   "url": "https://www.tpstech.in/products/dell-s3225qc-32-inch-4k-qd-oled-monitor",
+   "t": "2027-01-02T12:15:41.945Z"
   }
  ],
  "AW2726DM|amazon": {
@@ -358,9 +366,8 @@
   "t": "2026-11-11T13:25:23.977Z"
  },
  "lst|tpstech.in/products/dell-s3225qc-32-inch-4k-qd-oled-monitor|tpstechnologies": {
-  "price": 74250,
-  "t": "2026-12-29T19:55:31.712Z",
-  "was": 75826
+  "price": 67950,
+  "t": "2027-01-02T12:15:41.945Z"
  },
  "lst|tpstech.in/products/lg-32ep950-b-32-inch-4k-oled-pro-monitor|tpstechnologies": {
   "price": 170517,
