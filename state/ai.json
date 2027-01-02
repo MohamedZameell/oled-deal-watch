@@ -2943,6 +2943,14 @@
    "cond": "new",
    "size": 27,
    "seen": "2026-12-31"
+  },
+  "samsung odyssey oled g8 67.7 cm (27 inch) 4k ultra hd led backlit oled panel gaming monitor (ls27d300gawxxl)": {
+   "kind": "monitor",
+   "panel": "oled",
+   "model": null,
+   "cond": "new",
+   "size": 27,
+   "seen": "2027-01-02"
   }
  },
  "posts": {
@@ -2983,5 +2991,5 @@
   }
  },
  "day": "2027-01-02",
- "calls": 0
+ "calls": 1
 }
